@@ -1,0 +1,2752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas Joanne</title>
+<style>
+  html, body { width: 100%; height: 100%; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; overflow: hidden; background: #ede4dd; }
+  svg { display: block; width: 100vw; height: 100vh; height: 100dvh; }
+  .w { fill: #fff; }
+  .title { font: italic bold 32px "Times New Roman", serif; fill: #000; }
+  .yo { font: italic bold 19px Arial, sans-serif; text-anchor: middle; }
+  .tree { fill: none; stroke: #c5ae80; stroke-linecap: round; }
+  .top-star { fill: #c5ae80; stroke: #c5ae80; stroke-width: 5; stroke-linejoin: round; }
+  .string { stroke: #c79a45; stroke-width: 1; }
+  .gold { fill: #c79a45; }
+  .d { fill: none; stroke: #f4efe9; stroke-width: 1.5; }
+  .interactive { cursor: pointer; }
+  .interactive:focus-visible { filter: drop-shadow(0 0 5px #c79a45); }
+  .gift:hover { filter: drop-shadow(0 0 6px #c79a45); }
+  .gift-message { transform-box: fill-box; transform-origin: center; }
+  .gift-message.interactive:hover rect { stroke-width: 6; }
+  .gift-message.show { animation: message-pop 0.65s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+  .christmas-tree { transform-box: view-box; transform-origin: 382px 900px; animation: tree-sway 8s ease-in-out infinite; }
+  .wave-arm { transform-box: view-box; transform-origin: 690px 1005px; }
+  .character.waving .wave-arm { animation: wave 0.8s ease-in-out 2; }
+  @keyframes message-pop {
+    0% { opacity: 0; transform: scale(0.45) translateY(24px); }
+    70% { opacity: 1; transform: scale(1.08) translateY(0); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-22deg); }
+    55% { transform: rotate(10deg); }
+    75% { transform: rotate(-15deg); }
+  }
+  @keyframes tree-sway {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-0.8deg); }
+    75% { transform: rotate(0.8deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gift-message.show { animation: none; }
+    .christmas-tree { animation: none; }
+    .character.waving .wave-arm { animation: none; }
+  }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 763 1078">
+<defs>
+<g id="flake" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(0)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(60)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(120)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(180)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(240)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(300)"/></g>
+<g id="red" fill="none" stroke="#b5343a" stroke-width="5" stroke-linecap="round"><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(0)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(60)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(120)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(180)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(240)"/><path d="M0 0V-38M0 -22l-10 -10M0 -22l10 -10" transform="rotate(300)"/></g>
+<path id="spark" class="w" d="M0 -10L2 -3L9 -5L4 0L9 5L2 3L0 10L-2 3L-9 5L-4 0L-9 -5L-2 -3Z"/>
+<g id="star"><path fill="#be1e2d" stroke="#be1e2d" stroke-width="7" stroke-linejoin="round" d="M0 -37L10 -12L36 -9L16 9L22 35L0 21L-23 35L-16 9L-35 -10L-10 -12Z"/></g><g id="wstar"><path fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round" d="M0 -37L10 -12L36 -9L16 9L22 35L0 21L-23 35L-16 9L-35 -10L-10 -12Z"/><path d="M-6 -24l-3 8M-28 -5l9 3M-12 25l-6 5" stroke="#333" stroke-width="1.5"/></g><g id="gstar"><path fill="#406b37" stroke="#406b37" stroke-width="7" stroke-linejoin="round" d="M0 -37L10 -12L36 -9L16 9L22 35L0 21L-23 35L-16 9L-35 -10L-10 -12Z"/></g>
+</defs>
+<rect width="763" height="1078" fill="#ede4dd"/>
+<circle class="w" cx="14" cy="101" r="2.4"/>
+<circle class="w" cx="331" cy="1073" r="1.6"/>
+<circle class="w" cx="445" cy="20" r="1.2"/>
+<circle class="w" cx="110" cy="1071" r="2.3"/>
+<circle class="w" cx="74" cy="1062" r="1.9"/>
+<circle class="w" cx="751" cy="631" r="1.6"/>
+<circle class="w" cx="0" cy="324" r="1.4"/>
+<circle class="w" cx="754" cy="451" r="2.2"/>
+<circle class="w" cx="59" cy="1064" r="2.3"/>
+<circle class="w" cx="6" cy="625" r="2.3"/>
+<circle class="w" cx="22" cy="698" r="2.3"/>
+<circle class="w" cx="4" cy="374" r="1.4"/>
+<circle class="w" cx="219" cy="11" r="1.7"/>
+<circle class="w" cx="419" cy="1078" r="2.4"/>
+<circle class="w" cx="12" cy="249" r="1.1"/>
+<circle class="w" cx="634" cy="1036" r="1.1"/>
+<circle class="w" cx="10" cy="1024" r="2.1"/>
+<circle class="w" cx="755" cy="860" r="1.5"/>
+<circle class="w" cx="749" cy="475" r="1.0"/>
+<circle class="w" cx="78" cy="11" r="1.9"/>
+<circle class="w" cx="113" cy="15" r="1.0"/>
+<circle class="w" cx="748" cy="93" r="1.0"/>
+<circle class="w" cx="1" cy="221" r="1.5"/>
+<circle class="w" cx="578" cy="17" r="2.3"/>
+<circle class="w" cx="12" cy="542" r="1.9"/>
+<circle class="w" cx="624" cy="1070" r="1.7"/>
+<circle class="w" cx="5" cy="209" r="1.4"/>
+<circle class="w" cx="45" cy="238" r="1.2"/>
+<circle class="w" cx="1" cy="1035" r="2.0"/>
+<circle class="w" cx="694" cy="5" r="1.1"/>
+<circle class="w" cx="31" cy="801" r="1.1"/>
+<circle class="w" cx="451" cy="1059" r="1.9"/>
+<circle class="w" cx="755" cy="1047" r="2.0"/>
+<circle class="w" cx="665" cy="1066" r="1.3"/>
+<circle class="w" cx="25" cy="899" r="2.1"/>
+<circle class="w" cx="763" cy="892" r="2.4"/>
+<circle class="w" cx="336" cy="1060" r="2.2"/>
+<circle class="w" cx="472" cy="1074" r="2.0"/>
+<circle class="w" cx="761" cy="832" r="1.7"/>
+<circle class="w" cx="580" cy="7" r="1.7"/>
+<circle class="w" cx="365" cy="1072" r="2.4"/>
+<circle class="w" cx="15" cy="218" r="1.5"/>
+<circle class="w" cx="758" cy="845" r="2.4"/>
+<circle class="w" cx="491" cy="1076" r="1.0"/>
+<circle class="w" cx="756" cy="897" r="1.1"/>
+<circle class="w" cx="727" cy="384" r="1.0"/>
+<circle class="w" cx="19" cy="357" r="1.7"/>
+<circle class="w" cx="86" cy="2" r="1.0"/>
+<circle class="w" cx="25" cy="455" r="2.3"/>
+<circle class="w" cx="6" cy="555" r="1.4"/>
+<circle class="w" cx="21" cy="1012" r="2.2"/>
+<circle class="w" cx="464" cy="8" r="0.8"/>
+<circle class="w" cx="752" cy="118" r="1.1"/>
+<circle class="w" cx="138" cy="5" r="1.2"/>
+<circle class="w" cx="754" cy="17" r="2.1"/>
+<circle class="w" cx="187" cy="1078" r="2.0"/>
+<circle class="w" cx="733" cy="247" r="1.2"/>
+<circle class="w" cx="265" cy="1069" r="0.9"/>
+<circle class="w" cx="5" cy="545" r="1.9"/>
+<circle class="w" cx="2" cy="290" r="1.5"/>
+<circle class="w" cx="19" cy="334" r="0.8"/>
+<circle class="w" cx="760" cy="268" r="2.2"/>
+<circle class="w" cx="305" cy="1" r="1.2"/>
+<circle class="w" cx="546" cy="1072" r="1.4"/>
+<circle class="w" cx="749" cy="962" r="1.9"/>
+<circle class="w" cx="574" cy="1059" r="0.8"/>
+<circle class="w" cx="732" cy="1074" r="0.9"/>
+<circle class="w" cx="478" cy="2" r="2.2"/>
+<circle class="w" cx="562" cy="3" r="2.1"/>
+<circle class="w" cx="496" cy="1073" r="0.9"/>
+<circle class="w" cx="2" cy="159" r="2.1"/>
+<circle class="w" cx="21" cy="520" r="2.6"/>
+<circle class="w" cx="222" cy="8" r="1.0"/>
+<circle class="w" cx="66" cy="1057" r="0.9"/>
+<circle class="w" cx="748" cy="97" r="2.1"/>
+<circle class="w" cx="1" cy="884" r="2.4"/>
+<circle class="w" cx="4" cy="4" r="1.6"/>
+<circle class="w" cx="32" cy="405" r="1.4"/>
+<circle class="w" cx="0" cy="769" r="1.3"/>
+<circle class="w" cx="29" cy="938" r="2.5"/>
+<circle class="w" cx="7" cy="684" r="2.5"/>
+<circle class="w" cx="753" cy="1031" r="2.4"/>
+<circle class="w" cx="732" cy="789" r="1.6"/>
+<circle class="w" cx="218" cy="1060" r="1.0"/>
+<circle class="w" cx="753" cy="438" r="1.2"/>
+<circle class="w" cx="757" cy="174" r="1.2"/>
+<circle class="w" cx="747" cy="591" r="1.2"/>
+<circle class="w" cx="70" cy="1073" r="1.8"/>
+<circle class="w" cx="316" cy="0" r="0.9"/>
+<circle class="w" cx="15" cy="740" r="2.2"/>
+<circle class="w" cx="493" cy="1051" r="2.3"/>
+<circle class="w" cx="97" cy="18" r="2.5"/>
+<circle class="w" cx="748" cy="1048" r="1.2"/>
+<circle class="w" cx="171" cy="0" r="2.3"/>
+<circle class="w" cx="741" cy="41" r="2.1"/>
+<circle class="w" cx="403" cy="1065" r="1.0"/>
+<circle class="w" cx="20" cy="648" r="1.3"/>
+<circle class="w" cx="760" cy="261" r="1.7"/>
+<circle class="w" cx="42" cy="1063" r="2.0"/>
+<circle class="w" cx="196" cy="3" r="0.9"/>
+<circle class="w" cx="3" cy="315" r="0.9"/>
+<circle class="w" cx="749" cy="249" r="1.2"/>
+<circle class="w" cx="16" cy="523" r="0.9"/>
+<circle class="w" cx="41" cy="1065" r="1.5"/>
+<circle class="w" cx="543" cy="7" r="1.1"/>
+<circle class="w" cx="714" cy="1063" r="2.0"/>
+<circle class="w" cx="740" cy="87" r="1.6"/>
+<circle class="w" cx="428" cy="37" r="1.4"/>
+<circle class="w" cx="743" cy="349" r="2.1"/>
+<circle class="w" cx="751" cy="826" r="0.9"/>
+<circle class="w" cx="47" cy="26" r="1.5"/>
+<circle class="w" cx="6" cy="283" r="1.4"/>
+<circle class="w" cx="7" cy="1020" r="2.3"/>
+<circle class="w" cx="363" cy="23" r="1.3"/>
+<circle class="w" cx="760" cy="327" r="2.0"/>
+<circle class="w" cx="250" cy="1071" r="2.2"/>
+<circle class="w" cx="122" cy="15" r="1.8"/>
+<circle class="w" cx="674" cy="1077" r="1.0"/>
+<circle class="w" cx="742" cy="39" r="2.4"/>
+<circle class="w" cx="646" cy="1057" r="2.3"/>
+<circle class="w" cx="2" cy="474" r="1.2"/>
+<circle class="w" cx="12" cy="352" r="2.6"/>
+<circle class="w" cx="28" cy="1074" r="1.2"/>
+<circle class="w" cx="757" cy="129" r="1.1"/>
+<circle class="w" cx="343" cy="1065" r="2.5"/>
+<circle class="w" cx="486" cy="6" r="1.4"/>
+<circle class="w" cx="457" cy="3" r="1.4"/>
+<circle class="w" cx="11" cy="219" r="1.8"/>
+<circle class="w" cx="507" cy="22" r="1.5"/>
+<circle class="w" cx="15" cy="332" r="1.4"/>
+<circle class="w" cx="2" cy="695" r="1.5"/>
+<circle class="w" cx="331" cy="1" r="1.8"/>
+<circle class="w" cx="9" cy="691" r="1.0"/>
+<circle class="w" cx="2" cy="375" r="1.1"/>
+<circle class="w" cx="614" cy="14" r="2.5"/>
+<circle class="w" cx="752" cy="93" r="2.1"/>
+<circle class="w" cx="469" cy="1059" r="1.8"/>
+<circle class="w" cx="305" cy="23" r="1.2"/>
+<circle class="w" cx="29" cy="1059" r="1.9"/>
+<circle class="w" cx="5" cy="269" r="1.5"/>
+<circle class="w" cx="762" cy="667" r="2.3"/>
+<circle class="w" cx="305" cy="1077" r="1.5"/>
+<circle class="w" cx="741" cy="338" r="2.1"/>
+<circle class="w" cx="41" cy="1" r="1.0"/>
+<circle class="w" cx="622" cy="24" r="2.5"/>
+<circle class="w" cx="550" cy="1077" r="1.9"/>
+<circle class="w" cx="17" cy="155" r="2.5"/>
+<circle class="w" cx="470" cy="1051" r="1.2"/>
+<circle class="w" cx="744" cy="846" r="1.0"/>
+<circle class="w" cx="486" cy="30" r="1.8"/>
+<circle class="w" cx="654" cy="0" r="1.5"/>
+<circle class="w" cx="583" cy="1059" r="2.1"/>
+<circle class="w" cx="237" cy="5" r="2.4"/>
+<circle class="w" cx="570" cy="17" r="1.6"/>
+<circle class="w" cx="6" cy="24" r="1.4"/>
+<circle class="w" cx="399" cy="5" r="1.0"/>
+<circle class="w" cx="12" cy="263" r="1.0"/>
+<circle class="w" cx="597" cy="1066" r="0.8"/>
+<circle class="w" cx="16" cy="531" r="0.8"/>
+<circle class="w" cx="406" cy="11" r="2.2"/>
+<circle class="w" cx="151" cy="17" r="2.0"/>
+<circle class="w" cx="749" cy="324" r="0.9"/>
+<circle class="w" cx="763" cy="800" r="1.6"/>
+<circle class="w" cx="199" cy="1076" r="2.4"/>
+<circle class="w" cx="3" cy="850" r="1.3"/>
+<circle class="w" cx="387" cy="1067" r="2.3"/>
+<circle class="w" cx="672" cy="1055" r="2.4"/>
+<circle class="w" cx="755" cy="29" r="2.5"/>
+<circle class="w" cx="475" cy="1066" r="1.1"/>
+<circle class="w" cx="85" cy="6" r="2.1"/>
+<circle class="w" cx="484" cy="22" r="1.9"/>
+<circle class="w" cx="6" cy="576" r="2.4"/>
+<circle class="w" cx="755" cy="875" r="1.9"/>
+<circle class="w" cx="6" cy="854" r="1.3"/>
+<circle class="w" cx="3" cy="772" r="1.4"/>
+<circle class="w" cx="762" cy="445" r="1.6"/>
+<circle class="w" cx="410" cy="13" r="2.3"/>
+<circle class="w" cx="399" cy="1059" r="0.9"/>
+<circle class="w" cx="17" cy="533" r="2.3"/>
+<circle class="w" cx="1" cy="879" r="1.2"/>
+<circle class="w" cx="601" cy="1062" r="1.9"/>
+<circle class="w" cx="14" cy="961" r="1.6"/>
+<circle class="w" cx="327" cy="9" r="1.9"/>
+<circle class="w" cx="754" cy="653" r="0.9"/>
+<circle class="w" cx="30" cy="349" r="2.0"/>
+<circle class="w" cx="4" cy="498" r="1.2"/>
+<circle class="w" cx="471" cy="1075" r="2.1"/>
+<circle class="w" cx="25" cy="204" r="2.1"/>
+<circle class="w" cx="149" cy="11" r="1.3"/>
+<circle class="w" cx="19" cy="115" r="1.5"/>
+<circle class="w" cx="333" cy="29" r="0.8"/>
+<circle class="w" cx="2" cy="799" r="1.6"/>
+<circle class="w" cx="750" cy="629" r="1.2"/>
+<circle class="w" cx="346" cy="1060" r="1.0"/>
+<circle class="w" cx="762" cy="520" r="0.8"/>
+<circle class="w" cx="748" cy="964" r="1.4"/>
+<circle class="w" cx="744" cy="13" r="2.2"/>
+<circle class="w" cx="77" cy="1067" r="2.1"/>
+<circle class="w" cx="398" cy="18" r="2.0"/>
+<circle class="w" cx="741" cy="662" r="1.9"/>
+<circle class="w" cx="2" cy="453" r="1.4"/>
+<circle class="w" cx="15" cy="432" r="2.5"/>
+<circle class="w" cx="754" cy="208" r="2.0"/>
+<circle class="w" cx="112" cy="1076" r="2.2"/>
+<circle class="w" cx="751" cy="382" r="2.3"/>
+<circle class="w" cx="2" cy="1060" r="1.7"/>
+<circle class="w" cx="14" cy="672" r="2.4"/>
+<circle class="w" cx="652" cy="1061" r="2.4"/>
+<circle class="w" cx="502" cy="1064" r="1.3"/>
+<circle class="w" cx="441" cy="3" r="2.2"/>
+<circle class="w" cx="680" cy="1056" r="2.0"/>
+<circle class="w" cx="15" cy="572" r="1.6"/>
+<circle class="w" cx="179" cy="11" r="1.6"/>
+<circle class="w" cx="188" cy="1074" r="2.1"/>
+<circle class="w" cx="508" cy="1069" r="1.6"/>
+<circle class="w" cx="138" cy="14" r="0.9"/>
+<circle class="w" cx="2" cy="156" r="1.5"/>
+<circle class="w" cx="657" cy="1072" r="1.7"/>
+<circle class="w" cx="40" cy="1075" r="1.7"/>
+<circle class="w" cx="13" cy="546" r="2.0"/>
+<circle class="w" cx="228" cy="6" r="0.9"/>
+<circle class="w" cx="752" cy="7" r="1.1"/>
+<circle class="w" cx="746" cy="665" r="1.9"/>
+<circle class="w" cx="162" cy="14" r="1.0"/>
+<circle class="w" cx="710" cy="1067" r="1.0"/>
+<circle class="w" cx="11" cy="326" r="1.4"/>
+<circle class="w" cx="745" cy="889" r="2.2"/>
+<circle class="w" cx="755" cy="15" r="1.5"/>
+<circle class="w" cx="492" cy="1063" r="0.8"/>
+<circle class="w" cx="7" cy="2" r="1.2"/>
+<circle class="w" cx="549" cy="2" r="0.9"/>
+<circle class="w" cx="64" cy="1076" r="1.6"/>
+<circle class="w" cx="4" cy="952" r="1.9"/>
+<circle class="w" cx="760" cy="928" r="1.7"/>
+<circle class="w" cx="555" cy="15" r="1.0"/>
+<circle class="w" cx="319" cy="1045" r="2.5"/>
+<circle class="w" cx="1" cy="892" r="1.9"/>
+<circle class="w" cx="634" cy="5" r="2.4"/>
+<circle class="w" cx="752" cy="742" r="1.4"/>
+<circle class="w" cx="9" cy="880" r="0.9"/>
+<circle class="w" cx="209" cy="1067" r="2.0"/>
+<circle class="w" cx="735" cy="860" r="1.2"/>
+<circle class="w" cx="540" cy="1076" r="0.8"/>
+<circle class="w" cx="758" cy="832" r="1.2"/>
+<circle class="w" cx="14" cy="204" r="1.1"/>
+<circle class="w" cx="12" cy="434" r="1.1"/>
+<circle class="w" cx="661" cy="15" r="1.4"/>
+<circle class="w" cx="263" cy="8" r="2.6"/>
+<circle class="w" cx="754" cy="482" r="1.9"/>
+<circle class="w" cx="29" cy="1073" r="1.0"/>
+<circle class="w" cx="538" cy="14" r="2.4"/>
+<circle class="w" cx="760" cy="344" r="1.2"/>
+<circle class="w" cx="300" cy="21" r="2.6"/>
+<circle class="w" cx="719" cy="1072" r="1.8"/>
+<circle class="w" cx="600" cy="2" r="0.9"/>
+<circle class="w" cx="4" cy="1074" r="1.9"/>
+<circle class="w" cx="763" cy="519" r="1.1"/>
+<circle class="w" cx="698" cy="1071" r="2.4"/>
+<circle class="w" cx="59" cy="16" r="2.2"/>
+<circle class="w" cx="706" cy="24" r="2.6"/>
+<circle class="w" cx="8" cy="239" r="2.1"/>
+<circle class="w" cx="114" cy="1063" r="0.8"/>
+<circle class="w" cx="5" cy="974" r="2.6"/>
+<circle class="w" cx="481" cy="8" r="2.3"/>
+<circle class="w" cx="278" cy="0" r="1.0"/>
+<circle class="w" cx="10" cy="897" r="1.1"/>
+<circle class="w" cx="390" cy="17" r="1.3"/>
+<circle class="w" cx="6" cy="235" r="1.0"/>
+<circle class="w" cx="458" cy="1067" r="2.1"/>
+<circle class="w" cx="1" cy="722" r="1.1"/>
+<circle class="w" cx="2" cy="778" r="2.3"/>
+<circle class="w" cx="5" cy="1019" r="1.5"/>
+<circle class="w" cx="748" cy="40" r="2.1"/>
+<circle class="w" cx="272" cy="16" r="1.4"/>
+<circle class="w" cx="543" cy="1066" r="0.9"/>
+<circle class="w" cx="728" cy="27" r="1.8"/>
+<circle class="w" cx="472" cy="0" r="2.5"/>
+<circle class="w" cx="74" cy="6" r="1.9"/>
+<circle class="w" cx="740" cy="49" r="1.0"/>
+<circle class="w" cx="760" cy="131" r="2.4"/>
+<circle class="w" cx="570" cy="1073" r="2.5"/>
+<circle class="w" cx="757" cy="39" r="2.5"/>
+<circle class="w" cx="183" cy="2" r="2.2"/>
+<circle class="w" cx="13" cy="58" r="2.5"/>
+<circle class="w" cx="0" cy="572" r="1.6"/>
+<circle class="w" cx="172" cy="16" r="1.6"/>
+<circle class="w" cx="675" cy="11" r="2.0"/>
+<circle class="w" cx="29" cy="39" r="1.0"/>
+<circle class="w" cx="219" cy="34" r="1.9"/>
+<circle class="w" cx="15" cy="1005" r="1.7"/>
+<circle class="w" cx="17" cy="798" r="1.6"/>
+<circle class="w" cx="154" cy="1068" r="1.8"/>
+<circle class="w" cx="750" cy="413" r="1.9"/>
+<circle class="w" cx="705" cy="3" r="1.4"/>
+<circle class="w" cx="10" cy="171" r="2.4"/>
+<circle class="w" cx="720" cy="382" r="2.2"/>
+<circle class="w" cx="318" cy="1055" r="1.2"/>
+<circle class="w" cx="2" cy="796" r="2.2"/>
+<circle class="w" cx="761" cy="111" r="1.5"/>
+<circle class="w" cx="380" cy="21" r="2.2"/>
+<circle class="w" cx="349" cy="12" r="1.8"/>
+<circle class="w" cx="752" cy="1067" r="1.5"/>
+<circle class="w" cx="5" cy="627" r="2.5"/>
+<circle class="w" cx="12" cy="262" r="2.5"/>
+<circle class="w" cx="684" cy="11" r="1.9"/>
+<circle class="w" cx="761" cy="420" r="1.4"/>
+<circle class="w" cx="2" cy="441" r="2.0"/>
+<circle class="w" cx="736" cy="1077" r="1.9"/>
+<circle class="w" cx="9" cy="395" r="1.4"/>
+<circle class="w" cx="683" cy="1055" r="2.6"/>
+<circle class="w" cx="751" cy="444" r="0.9"/>
+<circle class="w" cx="269" cy="13" r="1.5"/>
+<circle class="w" cx="3" cy="8" r="2.0"/>
+<circle class="w" cx="587" cy="1056" r="2.4"/>
+<circle class="w" cx="120" cy="1064" r="1.0"/>
+<circle class="w" cx="374" cy="1071" r="2.2"/>
+<circle class="w" cx="110" cy="8" r="1.9"/>
+<circle class="w" cx="266" cy="18" r="2.4"/>
+<circle class="w" cx="190" cy="19" r="1.4"/>
+<circle class="w" cx="755" cy="534" r="2.5"/>
+<circle class="w" cx="315" cy="1068" r="0.8"/>
+<circle class="w" cx="130" cy="1058" r="2.4"/>
+<circle class="w" cx="756" cy="71" r="1.0"/>
+<circle class="w" cx="3" cy="503" r="1.6"/>
+<circle class="w" cx="7" cy="100" r="2.3"/>
+<circle class="w" cx="356" cy="1066" r="1.5"/>
+<circle class="w" cx="159" cy="1075" r="1.2"/>
+<circle class="w" cx="749" cy="642" r="1.6"/>
+<circle class="w" cx="15" cy="809" r="1.0"/>
+<circle class="w" cx="3" cy="31" r="1.1"/>
+<circle class="w" cx="135" cy="5" r="1.0"/>
+<circle class="w" cx="4" cy="208" r="1.0"/>
+<circle class="w" cx="17" cy="980" r="2.4"/>
+<circle class="w" cx="135" cy="1061" r="2.0"/>
+<circle class="w" cx="740" cy="977" r="1.0"/>
+<circle class="w" cx="4" cy="791" r="0.9"/>
+<circle class="w" cx="578" cy="12" r="1.9"/>
+<circle class="w" cx="174" cy="1068" r="2.5"/>
+<circle class="w" cx="7" cy="971" r="1.9"/>
+<circle class="w" cx="743" cy="3" r="2.2"/>
+<circle class="w" cx="0" cy="806" r="1.3"/>
+<circle class="w" cx="266" cy="6" r="1.7"/>
+<circle class="w" cx="740" cy="839" r="1.7"/>
+<circle class="w" cx="536" cy="1077" r="1.8"/>
+<circle class="w" cx="273" cy="1067" r="1.4"/>
+<circle class="w" cx="371" cy="1075" r="0.8"/>
+<circle class="w" cx="749" cy="633" r="1.2"/>
+<circle class="w" cx="418" cy="16" r="1.9"/>
+<circle class="w" cx="755" cy="525" r="0.9"/>
+<circle class="w" cx="13" cy="333" r="1.1"/>
+<circle class="w" cx="749" cy="1070" r="2.2"/>
+<circle class="w" cx="570" cy="3" r="2.0"/>
+<circle class="w" cx="737" cy="308" r="1.9"/>
+<circle class="w" cx="2" cy="806" r="1.5"/>
+<circle class="w" cx="645" cy="1075" r="2.2"/>
+<circle class="w" cx="9" cy="199" r="1.4"/>
+<circle class="w" cx="22" cy="62" r="2.2"/>
+<circle class="w" cx="738" cy="538" r="1.1"/>
+<circle class="w" cx="17" cy="149" r="1.5"/>
+<circle class="w" cx="649" cy="13" r="0.9"/>
+<circle class="w" cx="759" cy="68" r="0.8"/>
+<circle class="w" cx="125" cy="1073" r="1.8"/>
+<circle class="w" cx="15" cy="462" r="1.9"/>
+<circle class="w" cx="734" cy="1071" r="0.9"/>
+<circle class="w" cx="10" cy="518" r="1.3"/>
+<circle class="w" cx="8" cy="914" r="2.1"/>
+<circle class="w" cx="423" cy="12" r="1.6"/>
+<circle class="w" cx="16" cy="959" r="1.0"/>
+<circle class="w" cx="6" cy="245" r="1.8"/>
+<circle class="w" cx="561" cy="8" r="2.0"/>
+<circle class="w" cx="751" cy="675" r="2.5"/>
+<circle class="w" cx="351" cy="13" r="1.1"/>
+<circle class="w" cx="762" cy="401" r="0.8"/>
+<circle class="w" cx="92" cy="1070" r="1.0"/>
+<circle class="w" cx="128" cy="1047" r="2.2"/>
+<circle class="w" cx="630" cy="13" r="2.5"/>
+<circle class="w" cx="743" cy="122" r="2.5"/>
+<circle class="w" cx="147" cy="1072" r="1.8"/>
+<circle class="w" cx="56" cy="4" r="2.4"/>
+<circle class="w" cx="746" cy="1075" r="2.2"/>
+<circle class="w" cx="2" cy="541" r="2.2"/>
+<circle class="w" cx="57" cy="1" r="2.3"/>
+<circle class="w" cx="731" cy="1072" r="1.8"/>
+<circle class="w" cx="15" cy="47" r="1.4"/>
+<circle class="w" cx="755" cy="521" r="1.2"/>
+<circle class="w" cx="753" cy="1063" r="2.0"/>
+<circle class="w" cx="4" cy="618" r="1.1"/>
+<circle class="w" cx="698" cy="4" r="1.6"/>
+<circle class="w" cx="607" cy="8" r="1.3"/>
+<circle class="w" cx="9" cy="685" r="1.8"/>
+<circle class="w" cx="751" cy="543" r="2.4"/>
+<circle class="w" cx="115" cy="1058" r="2.0"/>
+<circle class="w" cx="745" cy="325" r="1.4"/>
+<circle class="w" cx="7" cy="997" r="1.3"/>
+<circle class="w" cx="14" cy="936" r="1.7"/>
+<circle class="w" cx="197" cy="1077" r="1.3"/>
+<circle class="w" cx="153" cy="3" r="1.2"/>
+<circle class="w" cx="735" cy="15" r="2.4"/>
+<circle class="w" cx="0" cy="16" r="0.8"/>
+<circle class="w" cx="1" cy="700" r="2.0"/>
+<circle class="w" cx="14" cy="661" r="2.6"/>
+<circle class="w" cx="736" cy="997" r="1.8"/>
+<circle class="w" cx="19" cy="101" r="1.1"/>
+<circle class="w" cx="273" cy="7" r="2.4"/>
+<circle class="w" cx="565" cy="1067" r="2.2"/>
+<circle class="w" cx="17" cy="761" r="1.5"/>
+<circle class="w" cx="1" cy="835" r="2.6"/>
+<circle class="w" cx="747" cy="1077" r="1.0"/>
+<circle class="w" cx="279" cy="1069" r="2.1"/>
+<circle class="w" cx="268" cy="1075" r="2.3"/>
+<circle class="w" cx="351" cy="1069" r="1.0"/>
+<circle class="w" cx="50" cy="10" r="0.9"/>
+<circle class="w" cx="735" cy="272" r="1.3"/>
+<circle class="w" cx="745" cy="459" r="1.3"/>
+<circle class="w" cx="759" cy="288" r="2.2"/>
+<circle class="w" cx="19" cy="523" r="1.1"/>
+<circle class="w" cx="762" cy="50" r="2.2"/>
+<circle class="w" cx="758" cy="321" r="0.8"/>
+<circle class="w" cx="102" cy="19" r="2.2"/>
+<circle class="w" cx="736" cy="990" r="2.1"/>
+<circle class="w" cx="4" cy="743" r="1.7"/>
+<circle class="w" cx="533" cy="1078" r="2.4"/>
+<circle class="w" cx="372" cy="5" r="2.0"/>
+<circle class="w" cx="416" cy="1073" r="2.3"/>
+<circle class="w" cx="738" cy="6" r="1.1"/>
+<circle class="w" cx="8" cy="212" r="2.2"/>
+<circle class="w" cx="1" cy="304" r="1.5"/>
+<circle class="w" cx="13" cy="452" r="1.5"/>
+<circle class="w" cx="743" cy="540" r="2.6"/>
+<circle class="w" cx="745" cy="94" r="1.9"/>
+<circle class="w" cx="530" cy="4" r="1.4"/>
+<circle class="w" cx="361" cy="3" r="1.8"/>
+<circle class="w" cx="761" cy="424" r="1.7"/>
+<circle class="w" cx="21" cy="716" r="2.2"/>
+<circle class="w" cx="14" cy="514" r="1.1"/>
+<circle class="w" cx="9" cy="877" r="1.1"/>
+<circle class="w" cx="747" cy="347" r="1.5"/>
+<circle class="w" cx="730" cy="111" r="1.4"/>
+<circle class="w" cx="6" cy="749" r="1.7"/>
+<circle class="w" cx="114" cy="1076" r="1.7"/>
+<circle class="w" cx="193" cy="1065" r="1.3"/>
+<circle class="w" cx="416" cy="1065" r="1.3"/>
+<circle class="w" cx="745" cy="854" r="1.9"/>
+<circle class="w" cx="12" cy="405" r="2.2"/>
+<circle class="w" cx="744" cy="140" r="1.9"/>
+<circle class="w" cx="9" cy="927" r="1.6"/>
+<circle class="w" cx="746" cy="639" r="1.6"/>
+<circle class="w" cx="760" cy="190" r="0.9"/>
+<circle class="w" cx="745" cy="433" r="0.9"/>
+<circle class="w" cx="1" cy="830" r="1.2"/>
+<circle class="w" cx="379" cy="2" r="2.3"/>
+<circle class="w" cx="368" cy="1077" r="1.6"/>
+<circle class="w" cx="111" cy="1050" r="0.8"/>
+<circle class="w" cx="0" cy="414" r="1.3"/>
+<circle class="w" cx="747" cy="865" r="2.3"/>
+<circle class="w" cx="1" cy="224" r="2.5"/>
+<circle class="w" cx="761" cy="762" r="2.0"/>
+<circle class="w" cx="8" cy="1026" r="0.9"/>
+<circle class="w" cx="612" cy="1074" r="2.5"/>
+<circle class="w" cx="751" cy="925" r="1.0"/>
+<circle class="w" cx="137" cy="1074" r="2.2"/>
+<circle class="w" cx="759" cy="864" r="1.8"/>
+<circle class="w" cx="77" cy="1058" r="2.5"/>
+<circle class="w" cx="736" cy="477" r="1.6"/>
+<circle class="w" cx="122" cy="7" r="2.2"/>
+<circle class="w" cx="197" cy="1074" r="2.5"/>
+<circle class="w" cx="489" cy="1075" r="1.0"/>
+<circle class="w" cx="761" cy="433" r="0.9"/>
+<circle class="w" cx="24" cy="567" r="1.4"/>
+<circle class="w" cx="739" cy="302" r="1.3"/>
+<circle class="w" cx="586" cy="5" r="1.3"/>
+<circle class="w" cx="738" cy="16" r="0.9"/>
+<circle class="w" cx="10" cy="118" r="2.3"/>
+<circle class="w" cx="749" cy="642" r="1.6"/>
+<circle class="w" cx="315" cy="19" r="0.9"/>
+<circle class="w" cx="506" cy="1073" r="2.0"/>
+<circle class="w" cx="759" cy="292" r="1.8"/>
+<circle class="w" cx="11" cy="577" r="1.5"/>
+<circle class="w" cx="693" cy="1074" r="1.2"/>
+<circle class="w" cx="12" cy="19" r="1.8"/>
+<circle class="w" cx="762" cy="1070" r="1.0"/>
+<circle class="w" cx="64" cy="5" r="2.2"/>
+<circle class="w" cx="257" cy="3" r="1.1"/>
+<circle class="w" cx="5" cy="498" r="0.8"/>
+<circle class="w" cx="762" cy="180" r="2.2"/>
+<circle class="w" cx="706" cy="1074" r="0.9"/>
+<circle class="w" cx="379" cy="4" r="1.9"/>
+<circle class="w" cx="38" cy="1061" r="2.0"/>
+<circle class="w" cx="23" cy="535" r="2.0"/>
+<circle class="w" cx="13" cy="897" r="1.9"/>
+<circle class="w" cx="747" cy="640" r="2.0"/>
+<circle class="w" cx="52" cy="14" r="2.3"/>
+<circle class="w" cx="376" cy="1073" r="2.1"/>
+<circle class="w" cx="747" cy="834" r="1.4"/>
+<circle class="w" cx="758" cy="641" r="2.3"/>
+<circle class="w" cx="4" cy="18" r="2.3"/>
+<circle class="w" cx="752" cy="425" r="1.6"/>
+<circle class="w" cx="223" cy="7" r="1.6"/>
+<circle class="w" cx="628" cy="1061" r="2.5"/>
+<circle class="w" cx="16" cy="879" r="2.5"/>
+<circle class="w" cx="37" cy="204" r="1.1"/>
+<circle class="w" cx="0" cy="0" r="2.3"/>
+<circle class="w" cx="2" cy="812" r="1.0"/>
+<circle class="w" cx="22" cy="673" r="2.5"/>
+<circle class="w" cx="8" cy="872" r="2.0"/>
+<circle class="w" cx="741" cy="900" r="2.0"/>
+<circle class="w" cx="739" cy="38" r="1.4"/>
+<circle class="w" cx="715" cy="1070" r="2.5"/>
+<circle class="w" cx="450" cy="9" r="2.2"/>
+<circle class="w" cx="321" cy="0" r="2.0"/>
+<circle class="w" cx="722" cy="899" r="1.7"/>
+<circle class="w" cx="606" cy="2" r="2.4"/>
+<circle class="w" cx="692" cy="1072" r="2.2"/>
+<circle class="w" cx="17" cy="334" r="1.2"/>
+<circle class="w" cx="14" cy="345" r="1.7"/>
+<circle class="w" cx="156" cy="7" r="1.9"/>
+<circle class="w" cx="12" cy="914" r="0.9"/>
+<circle class="w" cx="760" cy="311" r="1.9"/>
+<circle class="w" cx="2" cy="329" r="1.4"/>
+<circle class="w" cx="668" cy="1077" r="2.3"/>
+<circle class="w" cx="135" cy="8" r="1.5"/>
+<circle class="w" cx="4" cy="363" r="2.1"/>
+<circle class="w" cx="688" cy="1060" r="0.9"/>
+<circle class="w" cx="759" cy="254" r="1.6"/>
+<circle class="w" cx="602" cy="1067" r="2.0"/>
+<circle class="w" cx="685" cy="1073" r="2.3"/>
+<circle class="w" cx="757" cy="297" r="0.9"/>
+<circle class="w" cx="5" cy="333" r="1.8"/>
+<circle class="w" cx="55" cy="15" r="1.9"/>
+<circle class="w" cx="384" cy="1060" r="1.9"/>
+<circle class="w" cx="84" cy="27" r="1.4"/>
+<circle class="w" cx="605" cy="1071" r="2.3"/>
+<circle class="w" cx="619" cy="2" r="1.3"/>
+<circle class="w" cx="446" cy="9" r="1.2"/>
+<circle class="w" cx="251" cy="13" r="1.0"/>
+<circle class="w" cx="727" cy="206" r="1.9"/>
+<circle class="w" cx="148" cy="10" r="1.2"/>
+<circle class="w" cx="153" cy="1071" r="1.3"/>
+<circle class="w" cx="549" cy="21" r="2.4"/>
+<circle class="w" cx="12" cy="609" r="1.4"/>
+<circle class="w" cx="271" cy="9" r="1.0"/>
+<circle class="w" cx="655" cy="3" r="0.9"/>
+<circle class="w" cx="5" cy="117" r="1.7"/>
+<circle class="w" cx="501" cy="1062" r="1.3"/>
+<circle class="w" cx="759" cy="149" r="1.0"/>
+<circle class="w" cx="739" cy="93" r="2.2"/>
+<circle class="w" cx="247" cy="1064" r="1.7"/>
+<circle class="w" cx="156" cy="1066" r="1.0"/>
+<circle class="w" cx="702" cy="1063" r="2.2"/>
+<circle class="w" cx="657" cy="5" r="2.6"/>
+<circle class="w" cx="757" cy="68" r="1.2"/>
+<circle class="w" cx="432" cy="1062" r="2.1"/>
+<circle class="w" cx="153" cy="2" r="2.5"/>
+<circle class="w" cx="34" cy="1045" r="1.5"/>
+<circle class="w" cx="578" cy="2" r="1.1"/>
+<circle class="w" cx="247" cy="1076" r="1.5"/>
+<circle class="w" cx="495" cy="3" r="2.2"/>
+<circle class="w" cx="539" cy="2" r="2.0"/>
+<circle class="w" cx="349" cy="1050" r="1.2"/>
+<circle class="w" cx="759" cy="560" r="2.0"/>
+<circle class="w" cx="647" cy="4" r="2.2"/>
+<circle class="w" cx="440" cy="1049" r="0.9"/>
+<circle class="w" cx="457" cy="17" r="1.9"/>
+<circle class="w" cx="559" cy="1063" r="2.3"/>
+<circle class="w" cx="695" cy="4" r="1.3"/>
+<circle class="w" cx="7" cy="324" r="1.4"/>
+<circle class="w" cx="722" cy="5" r="2.2"/>
+<circle class="w" cx="8" cy="445" r="1.2"/>
+<circle class="w" cx="12" cy="959" r="1.8"/>
+<circle class="w" cx="27" cy="6" r="0.9"/>
+<circle class="w" cx="405" cy="9" r="1.5"/>
+<circle class="w" cx="494" cy="2" r="2.1"/>
+<circle class="w" cx="753" cy="745" r="2.1"/>
+<circle class="w" cx="719" cy="745" r="1.2"/>
+<circle class="w" cx="16" cy="75" r="1.5"/>
+<circle class="w" cx="49" cy="15" r="1.1"/>
+<circle class="w" cx="389" cy="4" r="2.4"/>
+<circle class="w" cx="21" cy="743" r="2.1"/>
+<circle class="w" cx="246" cy="11" r="1.0"/>
+<circle class="w" cx="512" cy="1065" r="1.1"/>
+<circle class="w" cx="448" cy="12" r="1.0"/>
+<circle class="w" cx="292" cy="18" r="0.9"/>
+<circle class="w" cx="714" cy="4" r="1.5"/>
+<circle class="w" cx="34" cy="715" r="2.4"/>
+<circle class="w" cx="171" cy="1075" r="1.5"/>
+<circle class="w" cx="14" cy="283" r="1.0"/>
+<circle class="w" cx="757" cy="496" r="2.1"/>
+<circle class="w" cx="309" cy="9" r="1.6"/>
+<circle class="w" cx="276" cy="4" r="0.9"/>
+<circle class="w" cx="165" cy="1074" r="2.5"/>
+<circle class="w" cx="735" cy="932" r="1.2"/>
+<circle class="w" cx="364" cy="23" r="1.0"/>
+<circle class="w" cx="758" cy="758" r="1.7"/>
+<circle class="w" cx="5" cy="704" r="0.8"/>
+<circle class="w" cx="762" cy="150" r="1.5"/>
+<circle class="w" cx="759" cy="924" r="1.5"/>
+<circle class="w" cx="552" cy="1077" r="1.3"/>
+<circle class="w" cx="232" cy="1075" r="0.9"/>
+<circle class="w" cx="724" cy="1" r="2.5"/>
+<circle class="w" cx="761" cy="207" r="1.6"/>
+<circle class="w" cx="17" cy="347" r="1.4"/>
+<circle class="w" cx="434" cy="0" r="1.1"/>
+<circle class="w" cx="13" cy="281" r="1.3"/>
+<circle class="w" cx="752" cy="627" r="2.4"/>
+<circle class="w" cx="61" cy="8" r="1.8"/>
+<circle class="w" cx="730" cy="1064" r="1.5"/>
+<circle class="w" cx="738" cy="26" r="1.1"/>
+<circle class="w" cx="404" cy="1067" r="2.0"/>
+<circle class="w" cx="405" cy="17" r="1.8"/>
+<circle class="w" cx="757" cy="196" r="2.0"/>
+<circle class="w" cx="10" cy="886" r="0.9"/>
+<circle class="w" cx="751" cy="480" r="1.4"/>
+<circle class="w" cx="746" cy="1065" r="1.8"/>
+<circle class="w" cx="760" cy="793" r="1.4"/>
+<circle class="w" cx="762" cy="38" r="1.0"/>
+<circle class="w" cx="755" cy="490" r="1.4"/>
+<circle class="w" cx="14" cy="747" r="2.2"/>
+<circle class="w" cx="742" cy="901" r="2.0"/>
+<circle class="w" cx="585" cy="1067" r="2.3"/>
+<circle class="w" cx="725" cy="214" r="0.8"/>
+<circle class="w" cx="761" cy="750" r="0.8"/>
+<circle class="w" cx="687" cy="1066" r="0.8"/>
+<circle class="w" cx="113" cy="36" r="1.6"/>
+<circle class="w" cx="747" cy="285" r="1.3"/>
+<circle class="w" cx="201" cy="16" r="1.7"/>
+<circle class="w" cx="755" cy="1062" r="2.3"/>
+<circle class="w" cx="745" cy="102" r="1.9"/>
+<circle class="w" cx="345" cy="1062" r="1.9"/>
+<circle class="w" cx="755" cy="683" r="1.2"/>
+<circle class="w" cx="3" cy="358" r="1.2"/>
+<circle class="w" cx="488" cy="2" r="1.2"/>
+<circle class="w" cx="12" cy="141" r="1.6"/>
+<circle class="w" cx="11" cy="334" r="2.1"/>
+<circle class="w" cx="591" cy="21" r="1.2"/>
+<circle class="w" cx="151" cy="1050" r="1.7"/>
+<circle class="w" cx="13" cy="335" r="2.0"/>
+<circle class="w" cx="758" cy="919" r="2.5"/>
+<circle class="w" cx="761" cy="1000" r="2.5"/>
+<circle class="w" cx="486" cy="13" r="2.4"/>
+<circle class="w" cx="522" cy="1068" r="2.3"/>
+<circle class="w" cx="6" cy="1039" r="1.3"/>
+<circle class="w" cx="534" cy="1076" r="1.9"/>
+<circle class="w" cx="758" cy="133" r="1.2"/>
+<circle class="w" cx="70" cy="8" r="1.5"/>
+<circle class="w" cx="355" cy="1058" r="1.0"/>
+<circle class="w" cx="375" cy="1072" r="2.2"/>
+<circle class="w" cx="756" cy="1" r="1.1"/>
+<circle class="w" cx="17" cy="61" r="1.2"/>
+<circle class="w" cx="25" cy="1026" r="2.3"/>
+<circle class="w" cx="2" cy="666" r="1.3"/>
+<circle class="w" cx="587" cy="1056" r="2.3"/>
+<circle class="w" cx="756" cy="2" r="1.3"/>
+<circle class="w" cx="21" cy="363" r="1.4"/>
+<circle class="w" cx="671" cy="1058" r="2.1"/>
+<circle class="w" cx="747" cy="8" r="2.1"/>
+<circle class="w" cx="275" cy="1050" r="2.4"/>
+<circle class="w" cx="52" cy="1" r="1.5"/>
+<circle class="w" cx="757" cy="965" r="1.6"/>
+<circle class="w" cx="1" cy="114" r="2.3"/>
+<circle class="w" cx="369" cy="13" r="1.2"/>
+<circle class="w" cx="33" cy="706" r="1.6"/>
+<circle class="w" cx="754" cy="198" r="1.3"/>
+<circle class="w" cx="21" cy="395" r="2.1"/>
+<circle class="w" cx="542" cy="1062" r="1.3"/>
+<circle class="w" cx="40" cy="12" r="1.9"/>
+<circle class="w" cx="759" cy="198" r="2.4"/>
+<circle class="w" cx="705" cy="10" r="2.4"/>
+<circle class="w" cx="712" cy="1068" r="1.9"/>
+<circle class="w" cx="198" cy="18" r="1.6"/>
+<circle class="w" cx="590" cy="9" r="2.2"/>
+<circle class="w" cx="3" cy="940" r="2.1"/>
+<circle class="w" cx="572" cy="28" r="2.3"/>
+<circle class="w" cx="663" cy="1" r="1.5"/>
+<circle class="w" cx="0" cy="1075" r="2.2"/>
+<circle class="w" cx="272" cy="1067" r="1.9"/>
+<circle class="w" cx="763" cy="544" r="1.1"/>
+<circle class="w" cx="749" cy="559" r="1.6"/>
+<circle class="w" cx="178" cy="1056" r="0.9"/>
+<circle class="w" cx="269" cy="10" r="2.4"/>
+<circle class="w" cx="32" cy="13" r="2.1"/>
+<circle class="w" cx="743" cy="4" r="2.0"/>
+<circle class="w" cx="6" cy="352" r="1.2"/>
+<circle class="w" cx="88" cy="1064" r="0.8"/>
+<circle class="w" cx="5" cy="296" r="0.8"/>
+<circle class="w" cx="11" cy="657" r="1.3"/>
+<circle class="w" cx="13" cy="874" r="0.8"/>
+<circle class="w" cx="4" cy="82" r="2.1"/>
+<circle class="w" cx="174" cy="1061" r="2.1"/>
+<circle class="w" cx="703" cy="18" r="1.1"/>
+<circle class="w" cx="757" cy="941" r="2.2"/>
+<circle class="w" cx="95" cy="1074" r="1.9"/>
+<circle class="w" cx="354" cy="1" r="2.5"/>
+<circle class="w" cx="298" cy="1051" r="2.6"/>
+<circle class="w" cx="681" cy="1046" r="2.0"/>
+<circle class="w" cx="741" cy="621" r="1.6"/>
+<circle class="w" cx="459" cy="4" r="2.3"/>
+<circle class="w" cx="493" cy="1055" r="2.1"/>
+<circle class="w" cx="644" cy="0" r="1.5"/>
+<circle class="w" cx="754" cy="965" r="1.1"/>
+<circle class="w" cx="601" cy="1063" r="2.0"/>
+<circle class="w" cx="12" cy="618" r="2.5"/>
+<circle class="w" cx="375" cy="15" r="0.9"/>
+<circle class="w" cx="746" cy="838" r="1.0"/>
+<circle class="w" cx="11" cy="469" r="2.3"/>
+<circle class="w" cx="74" cy="3" r="2.0"/>
+<circle class="w" cx="22" cy="548" r="1.7"/>
+<circle class="w" cx="29" cy="510" r="2.1"/>
+<circle class="w" cx="225" cy="1070" r="2.1"/>
+<circle class="w" cx="198" cy="1061" r="0.8"/>
+<circle class="w" cx="650" cy="24" r="1.6"/>
+<circle class="w" cx="712" cy="2" r="1.0"/>
+<circle class="w" cx="199" cy="1064" r="1.2"/>
+<circle class="w" cx="692" cy="1078" r="2.2"/>
+<circle class="w" cx="730" cy="106" r="2.4"/>
+<circle class="w" cx="10" cy="887" r="2.5"/>
+<circle class="w" cx="91" cy="1055" r="2.4"/>
+<circle class="w" cx="729" cy="1050" r="1.4"/>
+<circle class="w" cx="7" cy="1035" r="1.1"/>
+<circle class="w" cx="14" cy="31" r="1.0"/>
+<circle class="w" cx="3" cy="839" r="2.1"/>
+<circle class="w" cx="743" cy="388" r="1.9"/>
+<circle class="w" cx="7" cy="765" r="1.6"/>
+<circle class="w" cx="90" cy="1068" r="2.0"/>
+<circle class="w" cx="757" cy="3" r="0.9"/>
+<circle class="w" cx="753" cy="377" r="2.1"/>
+<circle class="w" cx="155" cy="1072" r="1.0"/>
+<circle class="w" cx="393" cy="3" r="2.1"/>
+<circle class="w" cx="455" cy="31" r="2.4"/>
+<circle class="w" cx="21" cy="1051" r="1.8"/>
+<circle class="w" cx="750" cy="387" r="2.4"/>
+<circle class="w" cx="9" cy="859" r="1.4"/>
+<circle class="w" cx="428" cy="2" r="0.9"/>
+<circle class="w" cx="741" cy="834" r="2.3"/>
+<circle class="w" cx="737" cy="1052" r="2.6"/>
+<circle class="w" cx="705" cy="17" r="0.9"/>
+<circle class="w" cx="5" cy="85" r="0.9"/>
+<circle class="w" cx="763" cy="761" r="1.6"/>
+<circle class="w" cx="380" cy="1069" r="2.1"/>
+<circle class="w" cx="36" cy="1" r="1.5"/>
+<circle class="w" cx="331" cy="1074" r="2.4"/>
+<circle class="w" cx="77" cy="7" r="1.5"/>
+<circle class="w" cx="512" cy="1057" r="2.0"/>
+<circle class="w" cx="757" cy="677" r="1.5"/>
+<circle class="w" cx="760" cy="607" r="1.6"/>
+<circle class="w" cx="361" cy="25" r="2.0"/>
+<circle class="w" cx="745" cy="1067" r="2.2"/>
+<circle class="w" cx="169" cy="4" r="2.3"/>
+<circle class="w" cx="752" cy="472" r="0.8"/>
+<circle class="w" cx="179" cy="15" r="1.0"/>
+<circle class="w" cx="759" cy="942" r="1.0"/>
+<circle class="w" cx="13" cy="933" r="2.5"/>
+<circle class="w" cx="156" cy="1078" r="1.4"/>
+<circle class="w" cx="17" cy="1062" r="0.9"/>
+<circle class="w" cx="15" cy="759" r="1.7"/>
+<circle class="w" cx="415" cy="1069" r="0.9"/>
+<circle class="w" cx="29" cy="230" r="1.4"/>
+<circle class="w" cx="6" cy="890" r="1.6"/>
+<circle class="w" cx="2" cy="294" r="1.4"/>
+<circle class="w" cx="679" cy="19" r="1.4"/>
+<circle class="w" cx="755" cy="526" r="1.5"/>
+<circle class="w" cx="4" cy="453" r="1.3"/>
+<circle class="w" cx="743" cy="1075" r="1.3"/>
+<circle class="w" cx="326" cy="1064" r="1.5"/>
+<circle class="w" cx="85" cy="26" r="2.6"/>
+<circle class="w" cx="597" cy="7" r="1.0"/>
+<circle class="w" cx="477" cy="6" r="1.9"/>
+<circle class="w" cx="19" cy="508" r="2.4"/>
+<circle class="w" cx="28" cy="14" r="1.7"/>
+<circle class="w" cx="758" cy="1" r="1.4"/>
+<circle class="w" cx="747" cy="633" r="1.5"/>
+<circle class="w" cx="232" cy="19" r="0.8"/>
+<circle class="w" cx="761" cy="646" r="1.6"/>
+<circle class="w" cx="743" cy="1012" r="2.4"/>
+<circle class="w" cx="32" cy="2" r="1.0"/>
+<circle class="w" cx="15" cy="375" r="2.1"/>
+<circle class="w" cx="390" cy="0" r="1.2"/>
+<circle class="w" cx="755" cy="91" r="2.5"/>
+<circle class="w" cx="11" cy="1061" r="1.0"/>
+<circle class="w" cx="730" cy="8" r="2.0"/>
+<circle class="w" cx="750" cy="759" r="1.1"/>
+<circle class="w" cx="2" cy="346" r="0.9"/>
+<circle class="w" cx="758" cy="188" r="1.1"/>
+<circle class="w" cx="664" cy="1070" r="2.1"/>
+<circle class="w" cx="103" cy="25" r="1.9"/>
+<circle class="w" cx="96" cy="1066" r="1.8"/>
+<circle class="w" cx="498" cy="1056" r="0.9"/>
+<circle class="w" cx="632" cy="1075" r="2.4"/>
+<circle class="w" cx="734" cy="257" r="1.1"/>
+<circle class="w" cx="11" cy="71" r="1.9"/>
+<circle class="w" cx="39" cy="8" r="2.1"/>
+<circle class="w" cx="336" cy="31" r="2.3"/>
+<circle class="w" cx="33" cy="997" r="1.9"/>
+<circle class="w" cx="615" cy="1064" r="1.2"/>
+<circle class="w" cx="13" cy="267" r="1.5"/>
+<circle class="w" cx="352" cy="1065" r="1.9"/>
+<circle class="w" cx="9" cy="535" r="2.5"/>
+<circle class="w" cx="360" cy="1069" r="1.2"/>
+<circle class="w" cx="620" cy="1077" r="1.9"/>
+<circle class="w" cx="759" cy="940" r="1.3"/>
+<circle class="w" cx="459" cy="1058" r="2.2"/>
+<circle class="w" cx="3" cy="504" r="2.1"/>
+<circle class="w" cx="757" cy="549" r="1.1"/>
+<circle class="w" cx="76" cy="1068" r="1.1"/>
+<circle class="w" cx="384" cy="1065" r="2.5"/>
+<circle class="w" cx="78" cy="1048" r="2.6"/>
+<circle class="w" cx="131" cy="1067" r="2.3"/>
+<circle class="w" cx="559" cy="1075" r="2.4"/>
+<circle class="w" cx="151" cy="8" r="1.3"/>
+<circle class="w" cx="283" cy="1078" r="1.0"/>
+<circle class="w" cx="87" cy="1065" r="1.7"/>
+<circle class="w" cx="28" cy="10" r="1.5"/>
+<circle class="w" cx="0" cy="871" r="2.0"/>
+<circle class="w" cx="759" cy="53" r="1.2"/>
+<circle class="w" cx="388" cy="1050" r="2.4"/>
+<circle class="w" cx="761" cy="507" r="1.0"/>
+<circle class="w" cx="0" cy="1006" r="1.5"/>
+<circle class="w" cx="337" cy="2" r="1.0"/>
+<circle class="w" cx="219" cy="3" r="2.3"/>
+<circle class="w" cx="760" cy="18" r="2.1"/>
+<circle class="w" cx="751" cy="127" r="1.6"/>
+<circle class="w" cx="749" cy="347" r="2.0"/>
+<circle class="w" cx="760" cy="118" r="0.9"/>
+<circle class="w" cx="760" cy="390" r="1.9"/>
+<circle class="w" cx="716" cy="1044" r="1.8"/>
+<circle class="w" cx="745" cy="474" r="2.2"/>
+<circle class="w" cx="705" cy="10" r="0.8"/>
+<circle class="w" cx="745" cy="688" r="2.3"/>
+<circle class="w" cx="54" cy="1058" r="1.6"/>
+<circle class="w" cx="745" cy="1063" r="1.3"/>
+<circle class="w" cx="659" cy="36" r="1.9"/>
+<circle class="w" cx="5" cy="492" r="1.8"/>
+<circle class="w" cx="72" cy="11" r="1.4"/>
+<circle class="w" cx="3" cy="295" r="2.4"/>
+<circle class="w" cx="749" cy="660" r="1.2"/>
+<circle class="w" cx="659" cy="1071" r="1.9"/>
+<circle class="w" cx="133" cy="1060" r="2.2"/>
+<circle class="w" cx="33" cy="1057" r="1.5"/>
+<circle class="w" cx="760" cy="1052" r="1.3"/>
+<circle class="w" cx="753" cy="1070" r="1.6"/>
+<circle class="w" cx="184" cy="1" r="2.3"/>
+<circle class="w" cx="13" cy="1061" r="1.1"/>
+<circle class="w" cx="119" cy="1068" r="1.4"/>
+<circle class="w" cx="420" cy="8" r="1.3"/>
+<circle class="w" cx="204" cy="1" r="1.5"/>
+<circle class="w" cx="600" cy="20" r="1.2"/>
+<circle class="w" cx="353" cy="8" r="1.6"/>
+<circle class="w" cx="677" cy="1064" r="0.8"/>
+<circle class="w" cx="760" cy="582" r="1.3"/>
+<circle class="w" cx="760" cy="362" r="1.6"/>
+<circle class="w" cx="432" cy="1072" r="1.5"/>
+<circle class="w" cx="567" cy="11" r="1.6"/>
+<circle class="w" cx="760" cy="992" r="2.0"/>
+<circle class="w" cx="681" cy="1074" r="1.7"/>
+<circle class="w" cx="11" cy="784" r="0.9"/>
+<circle class="w" cx="51" cy="1076" r="2.1"/>
+<circle class="w" cx="316" cy="5" r="1.2"/>
+<circle class="w" cx="11" cy="10" r="2.2"/>
+<circle class="w" cx="752" cy="101" r="0.9"/>
+<circle class="w" cx="752" cy="408" r="1.4"/>
+<circle class="w" cx="749" cy="539" r="1.7"/>
+<circle class="w" cx="78" cy="15" r="1.0"/>
+<circle class="w" cx="762" cy="49" r="2.4"/>
+<circle class="w" cx="1" cy="379" r="1.0"/>
+<circle class="w" cx="253" cy="1" r="2.4"/>
+<circle class="w" cx="484" cy="28" r="1.3"/>
+<circle class="w" cx="538" cy="13" r="2.4"/>
+<circle class="w" cx="695" cy="1" r="2.3"/>
+<circle class="w" cx="11" cy="868" r="1.0"/>
+<circle class="w" cx="748" cy="602" r="2.2"/>
+<circle class="w" cx="1" cy="532" r="1.1"/>
+<circle class="w" cx="708" cy="15" r="1.0"/>
+<circle class="w" cx="11" cy="947" r="1.6"/>
+<circle class="w" cx="677" cy="1050" r="2.4"/>
+<circle class="w" cx="662" cy="2" r="2.2"/>
+<circle class="w" cx="8" cy="423" r="2.0"/>
+<circle class="w" cx="762" cy="146" r="2.3"/>
+<circle class="w" cx="93" cy="1077" r="1.4"/>
+<circle class="w" cx="565" cy="23" r="1.8"/>
+<circle class="w" cx="752" cy="812" r="1.0"/>
+<circle class="w" cx="754" cy="942" r="1.5"/>
+<circle class="w" cx="752" cy="374" r="1.6"/>
+<circle class="w" cx="10" cy="415" r="1.3"/>
+<circle class="w" cx="215" cy="3" r="1.5"/>
+<circle class="w" cx="717" cy="13" r="1.3"/>
+<circle class="w" cx="9" cy="551" r="0.8"/>
+<circle class="w" cx="756" cy="691" r="1.8"/>
+<circle class="w" cx="235" cy="20" r="1.6"/>
+<circle class="w" cx="753" cy="274" r="1.7"/>
+<circle class="w" cx="19" cy="39" r="2.3"/>
+<circle class="w" cx="15" cy="1054" r="2.1"/>
+<circle class="w" cx="169" cy="35" r="2.4"/>
+<circle class="w" cx="741" cy="74" r="1.7"/>
+<circle class="w" cx="761" cy="259" r="1.9"/>
+<circle class="w" cx="728" cy="788" r="0.9"/>
+<circle class="w" cx="754" cy="844" r="2.4"/>
+<circle class="w" cx="228" cy="1074" r="0.9"/>
+<circle class="w" cx="71" cy="5" r="1.5"/>
+<circle class="w" cx="499" cy="1069" r="1.7"/>
+<circle class="w" cx="555" cy="10" r="1.6"/>
+<circle class="w" cx="346" cy="1066" r="2.3"/>
+<circle class="w" cx="763" cy="255" r="2.3"/>
+<circle class="w" cx="5" cy="344" r="2.0"/>
+<circle class="w" cx="758" cy="322" r="2.1"/>
+<circle class="w" cx="23" cy="384" r="2.5"/>
+<circle class="w" cx="669" cy="2" r="2.2"/>
+<circle class="w" cx="0" cy="699" r="1.2"/>
+<circle class="w" cx="249" cy="31" r="2.0"/>
+<circle class="w" cx="338" cy="1072" r="1.2"/>
+<circle class="w" cx="743" cy="103" r="1.4"/>
+<circle class="w" cx="132" cy="1064" r="2.2"/>
+<circle class="w" cx="315" cy="1066" r="2.4"/>
+<circle class="w" cx="3" cy="1031" r="1.4"/>
+<circle class="w" cx="5" cy="786" r="1.3"/>
+<circle class="w" cx="26" cy="688" r="1.7"/>
+<circle class="w" cx="763" cy="835" r="2.1"/>
+<circle class="w" cx="20" cy="283" r="1.7"/>
+<circle class="w" cx="180" cy="1078" r="1.2"/>
+<circle class="w" cx="519" cy="1066" r="1.5"/>
+<circle class="w" cx="324" cy="7" r="0.9"/>
+<circle class="w" cx="20" cy="553" r="2.5"/>
+<circle class="w" cx="287" cy="8" r="0.9"/>
+<circle class="w" cx="762" cy="371" r="2.5"/>
+<circle class="w" cx="757" cy="835" r="2.1"/>
+<circle class="w" cx="257" cy="18" r="2.0"/>
+<circle class="w" cx="6" cy="1006" r="2.2"/>
+<circle class="w" cx="749" cy="896" r="1.1"/>
+<circle class="w" cx="324" cy="1052" r="2.5"/>
+<circle class="w" cx="403" cy="14" r="1.7"/>
+<circle class="w" cx="744" cy="995" r="1.3"/>
+<circle class="w" cx="207" cy="8" r="1.2"/>
+<circle class="w" cx="445" cy="18" r="0.8"/>
+<circle class="w" cx="750" cy="537" r="1.9"/>
+<circle class="w" cx="588" cy="7" r="2.4"/>
+<circle class="w" cx="758" cy="1000" r="1.5"/>
+<circle class="w" cx="391" cy="14" r="1.4"/>
+<circle class="w" cx="11" cy="195" r="1.7"/>
+<circle class="w" cx="157" cy="1077" r="2.2"/>
+<circle class="w" cx="424" cy="1065" r="2.4"/>
+<circle class="w" cx="255" cy="1071" r="1.8"/>
+<circle class="w" cx="495" cy="1075" r="1.7"/>
+<circle class="w" cx="756" cy="605" r="1.5"/>
+<circle class="w" cx="760" cy="657" r="1.6"/>
+<circle class="w" cx="3" cy="396" r="0.8"/>
+<circle class="w" cx="716" cy="15" r="0.9"/>
+<circle class="w" cx="533" cy="1072" r="1.5"/>
+<circle class="w" cx="616" cy="1068" r="1.4"/>
+<circle class="w" cx="729" cy="480" r="1.8"/>
+<circle class="w" cx="449" cy="1058" r="2.5"/>
+<circle class="w" cx="166" cy="14" r="2.3"/>
+<circle class="w" cx="8" cy="70" r="0.8"/>
+<circle class="w" cx="18" cy="37" r="1.8"/>
+<circle class="w" cx="409" cy="1067" r="1.3"/>
+<circle class="w" cx="23" cy="229" r="1.9"/>
+<circle class="w" cx="755" cy="426" r="2.2"/>
+<circle class="w" cx="738" cy="891" r="2.0"/>
+<circle class="w" cx="401" cy="1044" r="1.3"/>
+<circle class="w" cx="625" cy="1055" r="1.0"/>
+<circle class="w" cx="24" cy="286" r="2.1"/>
+<circle class="w" cx="628" cy="1067" r="1.2"/>
+<circle class="w" cx="5" cy="730" r="0.9"/>
+<circle class="w" cx="432" cy="3" r="2.4"/>
+<circle class="w" cx="749" cy="1077" r="0.9"/>
+<circle class="w" cx="1" cy="384" r="1.3"/>
+<circle class="w" cx="570" cy="29" r="2.1"/>
+<circle class="w" cx="2" cy="47" r="1.4"/>
+<circle class="w" cx="259" cy="1066" r="2.4"/>
+<circle class="w" cx="13" cy="261" r="1.7"/>
+<circle class="w" cx="735" cy="896" r="0.8"/>
+<circle class="w" cx="2" cy="328" r="2.4"/>
+<circle class="w" cx="386" cy="3" r="1.8"/>
+<circle class="w" cx="3" cy="137" r="1.8"/>
+<circle class="w" cx="611" cy="1071" r="2.5"/>
+<circle class="w" cx="601" cy="2" r="1.0"/>
+<circle class="w" cx="18" cy="580" r="2.1"/>
+<circle class="w" cx="754" cy="747" r="1.5"/>
+<circle class="w" cx="30" cy="492" r="0.9"/>
+<circle class="w" cx="8" cy="381" r="1.5"/>
+<circle class="w" cx="16" cy="391" r="2.4"/>
+<circle class="w" cx="16" cy="43" r="1.3"/>
+<circle class="w" cx="425" cy="1061" r="1.0"/>
+<circle class="w" cx="633" cy="1062" r="1.2"/>
+<circle class="w" cx="708" cy="1073" r="1.1"/>
+<circle class="w" cx="736" cy="341" r="1.8"/>
+<circle class="w" cx="758" cy="136" r="1.9"/>
+<circle class="w" cx="733" cy="1053" r="2.1"/>
+<circle class="w" cx="753" cy="515" r="2.3"/>
+<circle class="w" cx="729" cy="82" r="1.8"/>
+<circle class="w" cx="34" cy="698" r="1.8"/>
+<circle class="w" cx="747" cy="1063" r="1.2"/>
+<circle class="w" cx="754" cy="136" r="1.6"/>
+<circle class="w" cx="18" cy="1068" r="1.8"/>
+<circle class="w" cx="3" cy="420" r="2.2"/>
+<circle class="w" cx="31" cy="1062" r="1.1"/>
+<circle class="w" cx="651" cy="3" r="1.3"/>
+<circle class="w" cx="698" cy="9" r="2.4"/>
+<circle class="w" cx="17" cy="329" r="2.5"/>
+<circle class="w" cx="239" cy="42" r="1.2"/>
+<circle class="w" cx="753" cy="28" r="2.5"/>
+<circle class="w" cx="7" cy="765" r="1.8"/>
+<circle class="w" cx="264" cy="20" r="0.9"/>
+<circle class="w" cx="498" cy="2" r="2.1"/>
+<circle class="w" cx="23" cy="800" r="2.3"/>
+<circle class="w" cx="752" cy="559" r="2.6"/>
+<circle class="w" cx="725" cy="603" r="2.3"/>
+<circle class="w" cx="654" cy="1042" r="2.3"/>
+<circle class="w" cx="21" cy="638" r="0.8"/>
+<circle class="w" cx="98" cy="8" r="2.1"/>
+<circle class="w" cx="751" cy="17" r="0.9"/>
+<circle class="w" cx="2" cy="81" r="1.0"/>
+<circle class="w" cx="446" cy="1058" r="2.6"/>
+<circle class="w" cx="290" cy="1073" r="2.0"/>
+<circle class="w" cx="346" cy="16" r="2.0"/>
+<circle class="w" cx="4" cy="1053" r="1.0"/>
+<circle class="w" cx="758" cy="103" r="1.9"/>
+<circle class="w" cx="563" cy="1073" r="2.6"/>
+<circle class="w" cx="754" cy="849" r="1.1"/>
+<circle class="w" cx="234" cy="1054" r="1.9"/>
+<circle class="w" cx="727" cy="465" r="0.8"/>
+<circle class="w" cx="732" cy="1069" r="1.8"/>
+<circle class="w" cx="28" cy="1015" r="2.1"/>
+<circle class="w" cx="465" cy="12" r="1.5"/>
+<circle class="w" cx="760" cy="18" r="1.9"/>
+<circle class="w" cx="760" cy="337" r="1.3"/>
+<circle class="w" cx="760" cy="73" r="2.6"/>
+<circle class="w" cx="762" cy="873" r="2.2"/>
+<circle class="w" cx="205" cy="1" r="1.9"/>
+<circle class="w" cx="464" cy="1070" r="2.0"/>
+<circle class="w" cx="591" cy="1072" r="0.9"/>
+<circle class="w" cx="754" cy="1076" r="1.0"/>
+<circle class="w" cx="750" cy="218" r="2.6"/>
+<circle class="w" cx="236" cy="1077" r="1.8"/>
+<circle class="w" cx="740" cy="114" r="1.8"/>
+<circle class="w" cx="740" cy="778" r="2.3"/>
+<circle class="w" cx="321" cy="1071" r="2.0"/>
+<circle class="w" cx="23" cy="549" r="1.3"/>
+<circle class="w" cx="694" cy="1052" r="1.9"/>
+<circle class="w" cx="14" cy="79" r="2.1"/>
+<circle class="w" cx="123" cy="1058" r="1.5"/>
+<circle class="w" cx="653" cy="1051" r="1.4"/>
+<circle class="w" cx="639" cy="1075" r="0.8"/>
+<circle class="w" cx="635" cy="1063" r="2.5"/>
+<circle class="w" cx="755" cy="666" r="2.0"/>
+<circle class="w" cx="741" cy="321" r="2.4"/>
+<circle class="w" cx="131" cy="4" r="2.3"/>
+<circle class="w" cx="761" cy="273" r="1.5"/>
+<circle class="w" cx="753" cy="300" r="2.0"/>
+<circle class="w" cx="160" cy="1049" r="1.2"/>
+<circle class="w" cx="358" cy="1073" r="2.0"/>
+<circle class="w" cx="514" cy="1046" r="2.2"/>
+<circle class="w" cx="590" cy="13" r="1.4"/>
+<circle class="w" cx="745" cy="735" r="2.4"/>
+<circle class="w" cx="741" cy="8" r="1.6"/>
+<circle class="w" cx="55" cy="1063" r="1.3"/>
+<circle class="w" cx="7" cy="862" r="2.0"/>
+<circle class="w" cx="762" cy="177" r="2.3"/>
+<circle class="w" cx="4" cy="76" r="1.6"/>
+<circle class="w" cx="12" cy="494" r="1.0"/>
+<circle class="w" cx="2" cy="344" r="1.7"/>
+<circle class="w" cx="691" cy="23" r="1.8"/>
+<circle class="w" cx="490" cy="31" r="0.9"/>
+<circle class="w" cx="568" cy="1059" r="1.3"/>
+<circle class="w" cx="4" cy="251" r="1.1"/>
+<circle class="w" cx="661" cy="16" r="1.3"/>
+<circle class="w" cx="89" cy="5" r="1.6"/>
+<circle class="w" cx="743" cy="753" r="1.2"/>
+<circle class="w" cx="741" cy="505" r="1.0"/>
+<circle class="w" cx="4" cy="306" r="1.3"/>
+<circle class="w" cx="191" cy="24" r="1.9"/>
+<circle class="w" cx="762" cy="308" r="2.5"/>
+<circle class="w" cx="704" cy="2" r="1.6"/>
+<circle class="w" cx="6" cy="1050" r="2.4"/>
+<circle class="w" cx="348" cy="1048" r="1.1"/>
+<circle class="w" cx="15" cy="70" r="2.6"/>
+<circle class="w" cx="670" cy="1074" r="1.0"/>
+<circle class="w" cx="397" cy="5" r="1.0"/>
+<circle class="w" cx="361" cy="38" r="1.4"/>
+<circle class="w" cx="40" cy="5" r="2.5"/>
+<circle class="w" cx="5" cy="822" r="2.6"/>
+<circle class="w" cx="755" cy="925" r="0.8"/>
+<circle class="w" cx="59" cy="7" r="2.5"/>
+<circle class="w" cx="429" cy="9" r="1.9"/>
+<circle class="w" cx="87" cy="31" r="1.0"/>
+<circle class="w" cx="2" cy="35" r="0.9"/>
+<circle class="w" cx="748" cy="622" r="2.6"/>
+<circle class="w" cx="755" cy="22" r="1.7"/>
+<circle class="w" cx="18" cy="933" r="1.0"/>
+<circle class="w" cx="406" cy="1" r="1.4"/>
+<circle class="w" cx="18" cy="732" r="1.4"/>
+<circle class="w" cx="229" cy="31" r="1.5"/>
+<circle class="w" cx="519" cy="1073" r="1.2"/>
+<circle class="w" cx="8" cy="523" r="1.6"/>
+<circle class="w" cx="395" cy="10" r="1.7"/>
+<circle class="w" cx="66" cy="17" r="1.2"/>
+<circle class="w" cx="23" cy="1044" r="2.0"/>
+<circle class="w" cx="637" cy="16" r="2.4"/>
+<circle class="w" cx="641" cy="1074" r="2.5"/>
+<circle class="w" cx="314" cy="4" r="1.4"/>
+<circle class="w" cx="49" cy="38" r="2.4"/>
+<circle class="w" cx="575" cy="10" r="2.4"/>
+<circle class="w" cx="586" cy="1070" r="1.8"/>
+<circle class="w" cx="6" cy="1061" r="2.4"/>
+<circle class="w" cx="763" cy="239" r="1.8"/>
+<circle class="w" cx="756" cy="408" r="2.2"/>
+<circle class="w" cx="746" cy="329" r="1.0"/>
+<circle class="w" cx="732" cy="462" r="2.2"/>
+<circle class="w" cx="140" cy="1036" r="1.4"/>
+<circle class="w" cx="542" cy="16" r="0.8"/>
+<circle class="w" cx="7" cy="549" r="1.5"/>
+<circle class="w" cx="755" cy="799" r="1.3"/>
+<circle class="w" cx="313" cy="1068" r="2.4"/>
+<circle class="w" cx="19" cy="386" r="1.8"/>
+<circle class="w" cx="762" cy="66" r="0.8"/>
+<circle class="w" cx="3" cy="80" r="2.5"/>
+<circle class="w" cx="211" cy="1060" r="2.3"/>
+<circle class="w" cx="297" cy="1045" r="1.7"/>
+<circle class="w" cx="15" cy="9" r="2.0"/>
+<circle class="w" cx="549" cy="10" r="1.8"/>
+<circle class="w" cx="428" cy="1078" r="2.2"/>
+<circle class="w" cx="12" cy="590" r="2.3"/>
+<circle class="w" cx="53" cy="1054" r="1.2"/>
+<circle class="w" cx="758" cy="1024" r="1.4"/>
+<circle class="w" cx="763" cy="957" r="1.8"/>
+<circle class="w" cx="13" cy="571" r="1.5"/>
+<circle class="w" cx="45" cy="19" r="0.9"/>
+<circle class="w" cx="353" cy="1067" r="2.2"/>
+<circle class="w" cx="14" cy="759" r="2.5"/>
+<circle class="w" cx="278" cy="1077" r="1.6"/>
+<circle class="w" cx="4" cy="966" r="1.9"/>
+<circle class="w" cx="4" cy="703" r="1.0"/>
+<circle class="w" cx="368" cy="16" r="2.2"/>
+<circle class="w" cx="140" cy="1069" r="1.8"/>
+<circle class="w" cx="6" cy="532" r="2.2"/>
+<circle class="w" cx="761" cy="80" r="1.5"/>
+<circle class="w" cx="659" cy="29" r="1.3"/>
+<circle class="w" cx="181" cy="1074" r="1.6"/>
+<circle class="w" cx="19" cy="1074" r="2.4"/>
+<circle class="w" cx="12" cy="591" r="1.0"/>
+<circle class="w" cx="752" cy="622" r="1.3"/>
+<circle class="w" cx="423" cy="6" r="1.7"/>
+<circle class="w" cx="391" cy="1057" r="1.2"/>
+<circle class="w" cx="379" cy="1072" r="2.5"/>
+<circle class="w" cx="762" cy="594" r="1.5"/>
+<circle class="w" cx="34" cy="821" r="0.9"/>
+<circle class="w" cx="102" cy="1068" r="1.7"/>
+<circle class="w" cx="754" cy="712" r="1.7"/>
+<circle class="w" cx="313" cy="1" r="1.2"/>
+<circle class="w" cx="756" cy="46" r="1.6"/>
+<circle class="w" cx="759" cy="1025" r="1.3"/>
+<circle class="w" cx="630" cy="25" r="2.4"/>
+<circle class="w" cx="725" cy="19" r="2.3"/>
+<circle class="w" cx="752" cy="233" r="2.6"/>
+<circle class="w" cx="74" cy="1073" r="2.4"/>
+<circle class="w" cx="706" cy="1066" r="1.4"/>
+<circle class="w" cx="412" cy="8" r="1.0"/>
+<circle class="w" cx="740" cy="100" r="1.8"/>
+<circle class="w" cx="356" cy="1067" r="1.6"/>
+<circle class="w" cx="342" cy="1069" r="1.5"/>
+<circle class="w" cx="748" cy="507" r="2.3"/>
+<circle class="w" cx="762" cy="179" r="2.5"/>
+<circle class="w" cx="157" cy="10" r="0.9"/>
+<circle class="w" cx="12" cy="1076" r="2.3"/>
+<circle class="w" cx="86" cy="7" r="1.8"/>
+<circle class="w" cx="30" cy="570" r="1.0"/>
+<circle class="w" cx="318" cy="1068" r="2.4"/>
+<circle class="w" cx="472" cy="1" r="2.0"/>
+<circle class="w" cx="611" cy="1066" r="2.1"/>
+<circle class="w" cx="16" cy="79" r="0.9"/>
+<circle class="w" cx="5" cy="1068" r="1.0"/>
+<circle class="w" cx="752" cy="78" r="1.7"/>
+<circle class="w" cx="683" cy="12" r="1.4"/>
+<circle class="w" cx="52" cy="1076" r="1.5"/>
+<circle class="w" cx="13" cy="681" r="2.1"/>
+<circle class="w" cx="732" cy="895" r="1.1"/>
+<circle class="w" cx="21" cy="514" r="2.1"/>
+<circle class="w" cx="695" cy="9" r="1.6"/>
+<circle class="w" cx="0" cy="1043" r="2.2"/>
+<circle class="w" cx="359" cy="11" r="1.6"/>
+<circle class="w" cx="675" cy="1041" r="2.3"/>
+<circle class="w" cx="189" cy="26" r="2.4"/>
+<circle class="w" cx="12" cy="723" r="1.7"/>
+<circle class="w" cx="259" cy="1061" r="1.9"/>
+<circle class="w" cx="6" cy="1073" r="1.2"/>
+<circle class="w" cx="752" cy="643" r="1.5"/>
+<circle class="w" cx="711" cy="1073" r="2.5"/>
+<circle class="w" cx="3" cy="114" r="1.2"/>
+<circle class="w" cx="543" cy="1071" r="2.1"/>
+<circle class="w" cx="527" cy="5" r="2.1"/>
+<circle class="w" cx="184" cy="1059" r="0.9"/>
+<circle class="w" cx="757" cy="921" r="2.2"/>
+<circle class="w" cx="471" cy="10" r="2.5"/>
+<circle class="w" cx="16" cy="819" r="2.0"/>
+<circle class="w" cx="220" cy="24" r="2.2"/>
+<circle class="w" cx="464" cy="12" r="1.9"/>
+<circle class="w" cx="761" cy="121" r="2.3"/>
+<circle class="w" cx="659" cy="1068" r="1.3"/>
+<circle class="w" cx="644" cy="10" r="2.3"/>
+<circle class="w" cx="105" cy="1070" r="2.4"/>
+<circle class="w" cx="456" cy="16" r="1.0"/>
+<circle class="w" cx="759" cy="813" r="0.9"/>
+<circle class="w" cx="324" cy="2" r="1.7"/>
+<circle class="w" cx="753" cy="670" r="0.9"/>
+<circle class="w" cx="376" cy="1076" r="1.3"/>
+<circle class="w" cx="625" cy="1064" r="2.1"/>
+<circle class="w" cx="351" cy="4" r="1.7"/>
+<circle class="w" cx="198" cy="3" r="1.3"/>
+<circle class="w" cx="283" cy="1071" r="1.1"/>
+<circle class="w" cx="14" cy="345" r="2.3"/>
+<circle class="w" cx="759" cy="447" r="1.5"/>
+<circle class="w" cx="6" cy="367" r="1.7"/>
+<circle class="w" cx="502" cy="1065" r="0.8"/>
+<circle class="w" cx="28" cy="317" r="2.1"/>
+<circle class="w" cx="677" cy="1074" r="0.9"/>
+<circle class="w" cx="747" cy="246" r="2.2"/>
+<circle class="w" cx="184" cy="1060" r="0.9"/>
+<circle class="w" cx="67" cy="1076" r="2.0"/>
+<circle class="w" cx="291" cy="3" r="1.8"/>
+<circle class="w" cx="0" cy="794" r="1.5"/>
+<circle class="w" cx="536" cy="1074" r="2.2"/>
+<circle class="w" cx="762" cy="274" r="1.7"/>
+<circle class="w" cx="9" cy="904" r="1.5"/>
+<circle class="w" cx="393" cy="1058" r="0.9"/>
+<circle class="w" cx="735" cy="238" r="1.4"/>
+<circle class="w" cx="96" cy="1066" r="2.2"/>
+<circle class="w" cx="752" cy="536" r="1.0"/>
+<circle class="w" cx="645" cy="9" r="1.8"/>
+<circle class="w" cx="110" cy="1076" r="2.5"/>
+<circle class="w" cx="7" cy="525" r="2.0"/>
+<circle class="w" cx="228" cy="23" r="2.4"/>
+<circle class="w" cx="19" cy="549" r="1.0"/>
+<circle class="w" cx="11" cy="191" r="1.1"/>
+<circle class="w" cx="18" cy="709" r="1.6"/>
+<circle class="w" cx="88" cy="7" r="1.8"/>
+<circle class="w" cx="4" cy="436" r="1.7"/>
+<circle class="w" cx="1" cy="650" r="1.9"/>
+<circle class="w" cx="412" cy="1" r="1.9"/>
+<circle class="w" cx="7" cy="595" r="1.5"/>
+<circle class="w" cx="758" cy="428" r="0.8"/>
+<circle class="w" cx="543" cy="5" r="1.1"/>
+<circle class="w" cx="670" cy="1065" r="1.4"/>
+<circle class="w" cx="718" cy="32" r="2.2"/>
+<circle class="w" cx="1" cy="654" r="1.1"/>
+<circle class="w" cx="8" cy="884" r="2.0"/>
+<circle class="w" cx="728" cy="843" r="2.5"/>
+<circle class="w" cx="751" cy="968" r="2.4"/>
+<circle class="w" cx="762" cy="432" r="2.5"/>
+<circle class="w" cx="0" cy="1059" r="1.4"/>
+<circle class="w" cx="602" cy="1059" r="2.5"/>
+<circle class="w" cx="3" cy="141" r="0.9"/>
+<circle class="w" cx="651" cy="1047" r="1.3"/>
+<circle class="w" cx="248" cy="1063" r="2.2"/>
+<circle class="w" cx="8" cy="16" r="2.6"/>
+<circle class="w" cx="1" cy="247" r="1.5"/>
+<circle class="w" cx="519" cy="24" r="2.1"/>
+<circle class="w" cx="749" cy="656" r="1.9"/>
+<circle class="w" cx="280" cy="11" r="1.4"/>
+<circle class="w" cx="5" cy="334" r="1.0"/>
+<circle class="w" cx="166" cy="1076" r="2.1"/>
+<circle class="w" cx="102" cy="1073" r="2.3"/>
+<circle class="w" cx="158" cy="40" r="1.9"/>
+<circle class="w" cx="240" cy="1068" r="0.9"/>
+<circle class="w" cx="747" cy="272" r="1.2"/>
+<circle class="w" cx="750" cy="112" r="2.5"/>
+<circle class="w" cx="46" cy="23" r="0.9"/>
+<circle class="w" cx="5" cy="801" r="1.0"/>
+<circle class="w" cx="669" cy="1" r="1.6"/>
+<circle class="w" cx="751" cy="67" r="1.5"/>
+<circle class="w" cx="118" cy="1075" r="2.1"/>
+<circle class="w" cx="99" cy="1069" r="2.0"/>
+<circle class="w" cx="481" cy="1066" r="1.5"/>
+<circle class="w" cx="761" cy="598" r="1.7"/>
+<circle class="w" cx="371" cy="1061" r="1.5"/>
+<circle class="w" cx="3" cy="691" r="2.0"/>
+<circle class="w" cx="742" cy="1042" r="2.2"/>
+<circle class="w" cx="744" cy="346" r="2.1"/>
+<circle class="w" cx="462" cy="3" r="2.4"/>
+<circle class="w" cx="13" cy="411" r="2.2"/>
+<circle class="w" cx="746" cy="787" r="1.5"/>
+<circle class="w" cx="204" cy="14" r="1.2"/>
+<circle class="w" cx="761" cy="246" r="1.0"/>
+<circle class="w" cx="5" cy="809" r="1.0"/>
+<circle class="w" cx="750" cy="530" r="1.9"/>
+<circle class="w" cx="760" cy="536" r="1.5"/>
+<circle class="w" cx="224" cy="1068" r="1.7"/>
+<circle class="w" cx="441" cy="2" r="1.0"/>
+<circle class="w" cx="446" cy="1065" r="2.0"/>
+<circle class="w" cx="86" cy="12" r="1.5"/>
+<circle class="w" cx="101" cy="19" r="1.1"/>
+<circle class="w" cx="762" cy="1068" r="2.1"/>
+<circle class="w" cx="24" cy="3" r="2.6"/>
+<circle class="w" cx="4" cy="875" r="1.5"/>
+<circle class="w" cx="359" cy="1071" r="2.3"/>
+<circle class="w" cx="306" cy="1055" r="2.5"/>
+<circle class="w" cx="8" cy="573" r="0.8"/>
+<circle class="w" cx="27" cy="1071" r="2.5"/>
+<circle class="w" cx="7" cy="7" r="1.1"/>
+<circle class="w" cx="737" cy="338" r="1.8"/>
+<circle class="w" cx="750" cy="969" r="2.5"/>
+<circle class="w" cx="291" cy="22" r="0.9"/>
+<circle class="w" cx="5" cy="1075" r="2.1"/>
+<circle class="w" cx="761" cy="946" r="2.1"/>
+<circle class="w" cx="601" cy="1065" r="1.7"/>
+<circle class="w" cx="693" cy="1068" r="1.5"/>
+<circle class="w" cx="7" cy="532" r="2.6"/>
+<circle class="w" cx="21" cy="23" r="1.2"/>
+<circle class="w" cx="748" cy="870" r="1.3"/>
+<circle class="w" cx="1" cy="719" r="0.9"/>
+<circle class="w" cx="8" cy="849" r="1.0"/>
+<circle class="w" cx="760" cy="816" r="2.1"/>
+<circle class="w" cx="7" cy="798" r="2.1"/>
+<circle class="w" cx="746" cy="752" r="1.5"/>
+<circle class="w" cx="724" cy="965" r="1.9"/>
+<circle class="w" cx="629" cy="2" r="2.3"/>
+<circle class="w" cx="756" cy="289" r="1.8"/>
+<circle class="w" cx="49" cy="1067" r="2.2"/>
+<circle class="w" cx="80" cy="1074" r="1.4"/>
+<circle class="w" cx="15" cy="173" r="0.9"/>
+<circle class="w" cx="26" cy="21" r="1.4"/>
+<circle class="w" cx="741" cy="961" r="1.8"/>
+<circle class="w" cx="9" cy="382" r="1.1"/>
+<circle class="w" cx="750" cy="263" r="1.9"/>
+<circle class="w" cx="369" cy="1077" r="2.5"/>
+<circle class="w" cx="21" cy="217" r="2.5"/>
+<circle class="w" cx="584" cy="4" r="1.1"/>
+<circle class="w" cx="745" cy="283" r="1.3"/>
+<circle class="w" cx="190" cy="36" r="2.4"/>
+<circle class="w" cx="90" cy="7" r="2.2"/>
+<circle class="w" cx="756" cy="95" r="2.4"/>
+<circle class="w" cx="625" cy="1" r="1.9"/>
+<circle class="w" cx="621" cy="1" r="1.0"/>
+<circle class="w" cx="697" cy="1068" r="1.1"/>
+<circle class="w" cx="762" cy="491" r="1.6"/>
+<circle class="w" cx="656" cy="4" r="0.8"/>
+<circle class="w" cx="710" cy="1071" r="1.9"/>
+<circle class="w" cx="107" cy="16" r="2.6"/>
+<circle class="w" cx="333" cy="23" r="1.3"/>
+<circle class="w" cx="195" cy="18" r="1.2"/>
+<circle class="w" cx="279" cy="1072" r="1.6"/>
+<circle class="w" cx="15" cy="319" r="1.0"/>
+<circle class="w" cx="327" cy="6" r="2.5"/>
+<circle class="w" cx="735" cy="981" r="2.3"/>
+<circle class="w" cx="762" cy="114" r="2.3"/>
+<circle class="w" cx="753" cy="22" r="2.4"/>
+<circle class="w" cx="10" cy="741" r="2.2"/>
+<circle class="w" cx="627" cy="1070" r="2.0"/>
+<circle class="w" cx="70" cy="12" r="1.9"/>
+<circle class="w" cx="736" cy="780" r="1.8"/>
+<circle class="w" cx="19" cy="238" r="1.0"/>
+<circle class="w" cx="17" cy="430" r="0.9"/>
+<circle class="w" cx="464" cy="34" r="1.0"/>
+<circle class="w" cx="3" cy="740" r="2.4"/>
+<circle class="w" cx="28" cy="90" r="2.1"/>
+<circle class="w" cx="5" cy="1027" r="1.8"/>
+<circle class="w" cx="2" cy="681" r="1.2"/>
+<circle class="w" cx="753" cy="901" r="1.9"/>
+<circle class="w" cx="450" cy="1073" r="2.6"/>
+<circle class="w" cx="473" cy="14" r="1.7"/>
+<circle class="w" cx="738" cy="83" r="1.4"/>
+<circle class="w" cx="762" cy="1064" r="1.0"/>
+<circle class="w" cx="741" cy="438" r="1.8"/>
+<circle class="w" cx="23" cy="398" r="2.2"/>
+<circle class="w" cx="699" cy="7" r="2.6"/>
+<circle class="w" cx="281" cy="15" r="2.6"/>
+<circle class="w" cx="753" cy="824" r="2.1"/>
+<circle class="w" cx="724" cy="1055" r="2.3"/>
+<circle class="w" cx="2" cy="93" r="2.0"/>
+<circle class="w" cx="26" cy="282" r="1.0"/>
+<circle class="w" cx="130" cy="1074" r="1.8"/>
+<circle class="w" cx="745" cy="737" r="1.0"/>
+<circle class="w" cx="24" cy="116" r="1.4"/>
+<circle class="w" cx="754" cy="1041" r="1.5"/>
+<circle class="w" cx="762" cy="107" r="2.4"/>
+<circle class="w" cx="452" cy="12" r="2.1"/>
+<circle class="w" cx="740" cy="326" r="1.1"/>
+<circle class="w" cx="309" cy="16" r="1.9"/>
+<circle class="w" cx="163" cy="11" r="1.1"/>
+<circle class="w" cx="271" cy="1062" r="1.6"/>
+<circle class="w" cx="177" cy="1065" r="1.5"/>
+<circle class="w" cx="119" cy="1073" r="2.3"/>
+<circle class="w" cx="243" cy="1060" r="2.4"/>
+<circle class="w" cx="11" cy="744" r="2.4"/>
+<circle class="w" cx="500" cy="1060" r="2.3"/>
+<circle class="w" cx="13" cy="531" r="1.7"/>
+<circle class="w" cx="755" cy="276" r="2.1"/>
+<circle class="w" cx="731" cy="26" r="1.5"/>
+<circle class="w" cx="20" cy="3" r="1.8"/>
+<circle class="w" cx="30" cy="18" r="1.7"/>
+<circle class="w" cx="754" cy="14" r="1.6"/>
+<circle class="w" cx="3" cy="1065" r="1.4"/>
+<circle class="w" cx="197" cy="19" r="2.2"/>
+<circle class="w" cx="754" cy="305" r="2.2"/>
+<circle class="w" cx="523" cy="21" r="1.3"/>
+<circle class="w" cx="5" cy="421" r="2.5"/>
+<circle class="w" cx="754" cy="733" r="1.1"/>
+<circle class="w" cx="749" cy="1027" r="1.8"/>
+<circle class="w" cx="2" cy="240" r="1.0"/>
+<circle class="w" cx="635" cy="6" r="2.2"/>
+<circle class="w" cx="12" cy="835" r="1.4"/>
+<circle class="w" cx="691" cy="13" r="0.9"/>
+<circle class="w" cx="613" cy="1068" r="1.3"/>
+<circle class="w" cx="18" cy="435" r="1.0"/>
+<circle class="w" cx="754" cy="1" r="2.4"/>
+<circle class="w" cx="374" cy="14" r="2.1"/>
+<circle class="w" cx="28" cy="111" r="1.2"/>
+<circle class="w" cx="515" cy="33" r="1.1"/>
+<circle class="w" cx="354" cy="2" r="0.9"/>
+<circle class="w" cx="268" cy="4" r="2.0"/>
+<circle class="w" cx="762" cy="545" r="2.0"/>
+<circle class="w" cx="761" cy="179" r="1.9"/>
+<circle class="w" cx="1" cy="941" r="2.1"/>
+<circle class="w" cx="756" cy="890" r="2.2"/>
+<circle class="w" cx="116" cy="23" r="1.1"/>
+<circle class="w" cx="596" cy="5" r="2.1"/>
+<circle class="w" cx="445" cy="3" r="2.5"/>
+<circle class="w" cx="760" cy="313" r="0.9"/>
+<circle class="w" cx="287" cy="32" r="2.4"/>
+<circle class="w" cx="754" cy="857" r="2.5"/>
+<circle class="w" cx="0" cy="895" r="2.1"/>
+<circle class="w" cx="40" cy="1047" r="2.0"/>
+<circle class="w" cx="8" cy="798" r="2.5"/>
+<circle class="w" cx="199" cy="1074" r="1.5"/>
+<circle class="w" cx="4" cy="696" r="1.6"/>
+<circle class="w" cx="385" cy="1069" r="1.0"/>
+<circle class="w" cx="756" cy="144" r="1.4"/>
+<circle class="w" cx="1" cy="783" r="2.1"/>
+<circle class="w" cx="758" cy="500" r="2.5"/>
+<circle class="w" cx="51" cy="1066" r="0.9"/>
+<circle class="w" cx="724" cy="468" r="2.2"/>
+<circle class="w" cx="761" cy="391" r="1.4"/>
+<circle class="w" cx="753" cy="708" r="1.7"/>
+<circle class="w" cx="179" cy="1074" r="1.3"/>
+<circle class="w" cx="457" cy="11" r="1.7"/>
+<circle class="w" cx="761" cy="434" r="2.2"/>
+<circle class="w" cx="4" cy="324" r="1.2"/>
+<circle class="w" cx="742" cy="9" r="1.2"/>
+<circle class="w" cx="580" cy="1067" r="2.5"/>
+<circle class="w" cx="10" cy="1071" r="1.1"/>
+<circle class="w" cx="22" cy="1071" r="1.2"/>
+<circle class="w" cx="748" cy="17" r="2.4"/>
+<circle class="w" cx="4" cy="239" r="2.2"/>
+<circle class="w" cx="39" cy="249" r="1.0"/>
+<circle class="w" cx="1" cy="59" r="1.1"/>
+<circle class="w" cx="333" cy="1075" r="1.1"/>
+<circle class="w" cx="750" cy="822" r="1.6"/>
+<circle class="w" cx="638" cy="1064" r="2.3"/>
+<circle class="w" cx="762" cy="455" r="1.6"/>
+<circle class="w" cx="129" cy="4" r="0.9"/>
+<circle class="w" cx="204" cy="1072" r="2.1"/>
+<circle class="w" cx="162" cy="7" r="2.2"/>
+<circle class="w" cx="7" cy="113" r="1.8"/>
+<circle class="w" cx="4" cy="448" r="1.9"/>
+<circle class="w" cx="520" cy="1042" r="2.6"/>
+<circle class="w" cx="753" cy="639" r="1.9"/>
+<circle class="w" cx="20" cy="1002" r="2.3"/>
+<circle class="w" cx="16" cy="518" r="2.2"/>
+<circle class="w" cx="2" cy="833" r="0.8"/>
+<circle class="w" cx="140" cy="1076" r="1.8"/>
+<circle class="w" cx="188" cy="1066" r="1.1"/>
+<circle class="w" cx="263" cy="1068" r="1.9"/>
+<circle class="w" cx="5" cy="983" r="1.3"/>
+<circle class="w" cx="695" cy="1056" r="1.0"/>
+<circle class="w" cx="1" cy="362" r="1.7"/>
+<circle class="w" cx="362" cy="1073" r="1.6"/>
+<circle class="w" cx="741" cy="19" r="2.5"/>
+<circle class="w" cx="209" cy="7" r="1.5"/>
+<circle class="w" cx="14" cy="296" r="1.3"/>
+<circle class="w" cx="435" cy="8" r="2.3"/>
+<circle class="w" cx="12" cy="397" r="2.3"/>
+<circle class="w" cx="3" cy="197" r="1.1"/>
+<circle class="w" cx="759" cy="10" r="1.8"/>
+<circle class="w" cx="139" cy="10" r="0.8"/>
+<circle class="w" cx="757" cy="1047" r="1.5"/>
+<circle class="w" cx="600" cy="1050" r="1.6"/>
+<circle class="w" cx="296" cy="1064" r="1.7"/>
+<circle class="w" cx="1" cy="1027" r="1.8"/>
+<circle class="w" cx="4" cy="206" r="1.6"/>
+<circle class="w" cx="12" cy="596" r="1.3"/>
+<circle class="w" cx="17" cy="1057" r="0.8"/>
+<circle class="w" cx="756" cy="378" r="1.1"/>
+<circle class="w" cx="416" cy="1074" r="1.2"/>
+<circle class="w" cx="759" cy="329" r="1.9"/>
+<circle class="w" cx="10" cy="716" r="2.2"/>
+<circle class="w" cx="752" cy="733" r="2.2"/>
+<circle class="w" cx="760" cy="669" r="2.4"/>
+<circle class="w" cx="190" cy="6" r="1.8"/>
+<circle class="w" cx="44" cy="1068" r="0.8"/>
+<circle class="w" cx="4" cy="369" r="1.7"/>
+<circle class="w" cx="709" cy="1067" r="2.0"/>
+<circle class="w" cx="745" cy="253" r="2.4"/>
+<circle class="w" cx="41" cy="328" r="1.5"/>
+<circle class="w" cx="762" cy="605" r="1.0"/>
+<circle class="w" cx="29" cy="1078" r="0.9"/>
+<circle class="w" cx="105" cy="5" r="1.8"/>
+<circle class="w" cx="10" cy="361" r="1.2"/>
+<circle class="w" cx="747" cy="420" r="0.8"/>
+<circle class="w" cx="307" cy="1064" r="1.4"/>
+<circle class="w" cx="703" cy="12" r="1.8"/>
+<circle class="w" cx="536" cy="5" r="1.4"/>
+<circle class="w" cx="10" cy="1043" r="1.0"/>
+<circle class="w" cx="387" cy="14" r="2.5"/>
+<circle class="w" cx="758" cy="134" r="1.3"/>
+<circle class="w" cx="35" cy="837" r="2.0"/>
+<circle class="w" cx="2" cy="543" r="2.0"/>
+<circle class="w" cx="745" cy="946" r="1.4"/>
+<circle class="w" cx="667" cy="1077" r="2.2"/>
+<circle class="w" cx="48" cy="1072" r="2.4"/>
+<circle class="w" cx="481" cy="1049" r="1.1"/>
+<circle class="w" cx="1" cy="557" r="1.7"/>
+<circle class="w" cx="4" cy="43" r="1.6"/>
+<circle class="w" cx="572" cy="21" r="2.1"/>
+<circle class="w" cx="26" cy="200" r="1.9"/>
+<circle class="w" cx="33" cy="637" r="1.3"/>
+<circle class="w" cx="29" cy="94" r="1.8"/>
+<circle class="w" cx="744" cy="414" r="1.3"/>
+<circle class="w" cx="697" cy="14" r="1.8"/>
+<circle class="w" cx="579" cy="4" r="2.0"/>
+<circle class="w" cx="739" cy="368" r="2.0"/>
+<circle class="w" cx="498" cy="1055" r="2.4"/>
+<circle class="w" cx="746" cy="228" r="1.2"/>
+<circle class="w" cx="346" cy="1075" r="1.5"/>
+<circle class="w" cx="756" cy="243" r="1.1"/>
+<circle class="w" cx="760" cy="543" r="1.3"/>
+<circle class="w" cx="597" cy="18" r="1.2"/>
+<circle class="w" cx="3" cy="394" r="2.0"/>
+<circle class="w" cx="8" cy="498" r="1.5"/>
+<circle class="w" cx="750" cy="757" r="1.7"/>
+<circle class="w" cx="752" cy="1044" r="1.2"/>
+<circle class="w" cx="752" cy="43" r="1.5"/>
+<circle class="w" cx="750" cy="573" r="2.6"/>
+<circle class="w" cx="753" cy="741" r="1.1"/>
+<circle class="w" cx="7" cy="936" r="1.6"/>
+<circle class="w" cx="397" cy="1073" r="1.4"/>
+<circle class="w" cx="225" cy="1072" r="2.5"/>
+<circle class="w" cx="339" cy="1060" r="2.1"/>
+<circle class="w" cx="288" cy="5" r="2.2"/>
+<circle class="w" cx="693" cy="14" r="1.7"/>
+<circle class="w" cx="761" cy="465" r="0.9"/>
+<circle class="w" cx="750" cy="486" r="2.4"/>
+<circle class="w" cx="762" cy="70" r="1.5"/>
+<circle class="w" cx="760" cy="92" r="0.9"/>
+<circle class="w" cx="3" cy="313" r="1.4"/>
+<circle class="w" cx="0" cy="1072" r="1.8"/>
+<circle class="w" cx="4" cy="1075" r="1.0"/>
+<circle class="w" cx="268" cy="18" r="0.9"/>
+<circle class="w" cx="758" cy="775" r="1.7"/>
+<circle class="w" cx="1" cy="255" r="2.5"/>
+<circle class="w" cx="28" cy="22" r="1.6"/>
+<circle class="w" cx="758" cy="792" r="2.0"/>
+<circle class="w" cx="177" cy="1074" r="1.0"/>
+<circle class="w" cx="727" cy="1" r="1.8"/>
+<circle class="w" cx="754" cy="643" r="1.5"/>
+<circle class="w" cx="605" cy="1073" r="2.1"/>
+<circle class="w" cx="755" cy="80" r="2.4"/>
+<circle class="w" cx="9" cy="315" r="1.8"/>
+<circle class="w" cx="713" cy="1077" r="1.9"/>
+<circle class="w" cx="164" cy="1076" r="1.2"/>
+<circle class="w" cx="9" cy="780" r="1.0"/>
+<circle class="w" cx="103" cy="7" r="1.5"/>
+<circle class="w" cx="730" cy="8" r="2.6"/>
+<circle class="w" cx="686" cy="1073" r="1.7"/>
+<circle class="w" cx="458" cy="1060" r="1.6"/>
+<circle class="w" cx="9" cy="693" r="2.2"/>
+<circle class="w" cx="747" cy="906" r="2.2"/>
+<circle class="w" cx="762" cy="1075" r="1.6"/>
+<circle class="w" cx="752" cy="187" r="1.0"/>
+<circle class="w" cx="271" cy="1068" r="1.7"/>
+<circle class="w" cx="749" cy="89" r="1.1"/>
+<circle class="w" cx="270" cy="6" r="1.2"/>
+<circle class="w" cx="343" cy="1064" r="2.3"/>
+<circle class="w" cx="679" cy="19" r="2.0"/>
+<circle class="w" cx="12" cy="1021" r="2.5"/>
+<circle class="w" cx="761" cy="870" r="1.1"/>
+<circle class="w" cx="21" cy="547" r="2.1"/>
+<circle class="w" cx="386" cy="1060" r="2.6"/>
+<circle class="w" cx="46" cy="1078" r="2.4"/>
+<circle class="w" cx="30" cy="1" r="1.5"/>
+<circle class="w" cx="177" cy="1057" r="0.9"/>
+<circle class="w" cx="92" cy="1063" r="1.6"/>
+<circle class="w" cx="757" cy="408" r="0.9"/>
+<circle class="w" cx="9" cy="1057" r="1.7"/>
+<circle class="w" cx="390" cy="1067" r="2.6"/>
+<circle class="w" cx="148" cy="1076" r="1.7"/>
+<circle class="w" cx="10" cy="914" r="2.5"/>
+<circle class="w" cx="9" cy="64" r="2.3"/>
+<circle class="w" cx="251" cy="1059" r="1.5"/>
+<circle class="w" cx="139" cy="2" r="2.6"/>
+<circle class="w" cx="676" cy="1049" r="1.2"/>
+<circle class="w" cx="32" cy="253" r="1.3"/>
+<circle class="w" cx="393" cy="14" r="2.4"/>
+<circle class="w" cx="495" cy="3" r="1.1"/>
+<circle class="w" cx="5" cy="380" r="1.1"/>
+<circle class="w" cx="756" cy="202" r="1.0"/>
+<circle class="w" cx="5" cy="603" r="2.6"/>
+<circle class="w" cx="1" cy="823" r="2.5"/>
+<circle class="w" cx="38" cy="3" r="2.6"/>
+<circle class="w" cx="604" cy="10" r="1.8"/>
+<circle class="w" cx="604" cy="1076" r="1.8"/>
+<circle class="w" cx="254" cy="1073" r="1.9"/>
+<circle class="w" cx="13" cy="844" r="1.0"/>
+<circle class="w" cx="454" cy="1069" r="1.0"/>
+<circle class="w" cx="731" cy="984" r="2.0"/>
+<circle class="w" cx="4" cy="715" r="0.9"/>
+<circle class="w" cx="107" cy="16" r="0.9"/>
+<circle class="w" cx="11" cy="255" r="1.0"/>
+<circle class="w" cx="746" cy="331" r="2.3"/>
+<circle class="w" cx="7" cy="237" r="0.8"/>
+<circle class="w" cx="444" cy="19" r="0.9"/>
+<circle class="w" cx="263" cy="9" r="1.1"/>
+<circle class="w" cx="755" cy="11" r="1.9"/>
+<circle class="w" cx="2" cy="126" r="2.3"/>
+<circle class="w" cx="407" cy="1061" r="0.9"/>
+<circle class="w" cx="10" cy="485" r="1.9"/>
+<circle class="w" cx="269" cy="1028" r="1.2"/>
+<circle class="w" cx="231" cy="5" r="2.0"/>
+<circle class="w" cx="321" cy="14" r="2.6"/>
+<circle class="w" cx="754" cy="65" r="2.5"/>
+<circle class="w" cx="266" cy="1060" r="1.0"/>
+<circle class="w" cx="133" cy="1074" r="2.2"/>
+<circle class="w" cx="116" cy="1055" r="1.1"/>
+<circle class="w" cx="23" cy="132" r="1.0"/>
+<circle class="w" cx="44" cy="1052" r="2.2"/>
+<circle class="w" cx="193" cy="1076" r="2.4"/>
+<circle class="w" cx="751" cy="482" r="1.5"/>
+<circle class="w" cx="641" cy="1043" r="1.0"/>
+<circle class="w" cx="697" cy="11" r="1.5"/>
+<circle class="w" cx="762" cy="502" r="0.9"/>
+<circle class="w" cx="763" cy="922" r="1.6"/>
+<circle class="w" cx="761" cy="95" r="1.5"/>
+<circle class="w" cx="739" cy="1070" r="2.4"/>
+<circle class="w" cx="723" cy="14" r="1.3"/>
+<circle class="w" cx="757" cy="886" r="1.4"/>
+<circle class="w" cx="691" cy="16" r="1.7"/>
+<circle class="w" cx="756" cy="6" r="1.3"/>
+<circle class="w" cx="762" cy="618" r="2.1"/>
+<circle class="w" cx="372" cy="19" r="2.4"/>
+<circle class="w" cx="5" cy="17" r="1.5"/>
+<circle class="w" cx="761" cy="1057" r="1.4"/>
+<circle class="w" cx="296" cy="22" r="2.0"/>
+<circle class="w" cx="7" cy="389" r="1.2"/>
+<circle class="w" cx="708" cy="1076" r="1.1"/>
+<circle class="w" cx="689" cy="1069" r="1.1"/>
+<circle class="w" cx="761" cy="5" r="2.0"/>
+<circle class="w" cx="236" cy="16" r="2.2"/>
+<circle class="w" cx="748" cy="445" r="1.5"/>
+<circle class="w" cx="389" cy="1068" r="2.1"/>
+<circle class="w" cx="10" cy="396" r="1.0"/>
+<circle class="w" cx="191" cy="1075" r="1.6"/>
+<circle class="w" cx="457" cy="1073" r="1.6"/>
+<circle class="w" cx="732" cy="242" r="0.9"/>
+<circle class="w" cx="468" cy="5" r="1.5"/>
+<circle class="w" cx="187" cy="1060" r="2.3"/>
+<circle class="w" cx="751" cy="553" r="2.5"/>
+<circle class="w" cx="739" cy="989" r="1.8"/>
+<circle class="w" cx="6" cy="474" r="2.3"/>
+<circle class="w" cx="748" cy="594" r="2.3"/>
+<circle class="w" cx="209" cy="1067" r="2.2"/>
+<circle class="w" cx="9" cy="86" r="1.9"/>
+<circle class="w" cx="733" cy="431" r="1.8"/>
+<circle class="w" cx="754" cy="1067" r="1.8"/>
+<circle class="w" cx="2" cy="1003" r="1.8"/>
+<circle class="w" cx="755" cy="848" r="2.6"/>
+<circle class="w" cx="13" cy="1018" r="1.4"/>
+<circle class="w" cx="26" cy="685" r="0.9"/>
+<circle class="w" cx="497" cy="6" r="2.4"/>
+<circle class="w" cx="749" cy="573" r="2.2"/>
+<circle class="w" cx="514" cy="1071" r="1.4"/>
+<circle class="w" cx="37" cy="999" r="2.2"/>
+<circle class="w" cx="11" cy="824" r="2.5"/>
+<circle class="w" cx="731" cy="179" r="1.3"/>
+<circle class="w" cx="741" cy="35" r="2.3"/>
+<circle class="w" cx="622" cy="1068" r="1.2"/>
+<circle class="w" cx="154" cy="13" r="1.7"/>
+<circle class="w" cx="363" cy="1039" r="1.4"/>
+<circle class="w" cx="3" cy="1059" r="1.8"/>
+<circle class="w" cx="342" cy="1076" r="2.2"/>
+<circle class="w" cx="563" cy="1077" r="0.9"/>
+<circle class="w" cx="13" cy="213" r="1.2"/>
+<circle class="w" cx="326" cy="3" r="2.5"/>
+<circle class="w" cx="763" cy="1057" r="2.4"/>
+<circle class="w" cx="674" cy="1063" r="1.0"/>
+<circle class="w" cx="184" cy="1048" r="1.1"/>
+<circle class="w" cx="756" cy="417" r="2.1"/>
+<circle class="w" cx="9" cy="475" r="1.1"/>
+<circle class="w" cx="291" cy="1049" r="2.4"/>
+<circle class="w" cx="328" cy="10" r="1.6"/>
+<circle class="w" cx="430" cy="1051" r="2.3"/>
+<circle class="w" cx="381" cy="1057" r="0.9"/>
+<circle class="w" cx="26" cy="209" r="0.9"/>
+<circle class="w" cx="746" cy="884" r="1.2"/>
+<circle class="w" cx="620" cy="1066" r="1.2"/>
+<circle class="w" cx="36" cy="1067" r="1.9"/>
+<circle class="w" cx="756" cy="293" r="1.6"/>
+<circle class="w" cx="542" cy="1075" r="2.0"/>
+<circle class="w" cx="354" cy="8" r="1.9"/>
+<circle class="w" cx="471" cy="1071" r="1.4"/>
+<circle class="w" cx="754" cy="1072" r="2.0"/>
+<circle class="w" cx="742" cy="1014" r="2.1"/>
+<circle class="w" cx="7" cy="685" r="1.0"/>
+<circle class="w" cx="2" cy="284" r="1.4"/>
+<circle class="w" cx="527" cy="9" r="2.4"/>
+<circle class="w" cx="6" cy="361" r="1.5"/>
+<circle class="w" cx="762" cy="1048" r="2.4"/>
+<circle class="w" cx="14" cy="642" r="1.6"/>
+<circle class="w" cx="761" cy="355" r="1.8"/>
+<circle class="w" cx="753" cy="282" r="2.4"/>
+<circle class="w" cx="440" cy="28" r="1.7"/>
+<circle class="w" cx="55" cy="1070" r="0.8"/>
+<circle class="w" cx="245" cy="9" r="1.4"/>
+<circle class="w" cx="759" cy="3" r="2.5"/>
+<circle class="w" cx="18" cy="978" r="1.4"/>
+<circle class="w" cx="754" cy="428" r="1.8"/>
+<circle class="w" cx="704" cy="1061" r="1.2"/>
+<circle class="w" cx="2" cy="758" r="1.4"/>
+<circle class="w" cx="273" cy="7" r="1.4"/>
+<circle class="w" cx="758" cy="606" r="2.2"/>
+<circle class="w" cx="8" cy="691" r="2.5"/>
+<circle class="w" cx="526" cy="1075" r="1.8"/>
+<circle class="w" cx="730" cy="1051" r="1.5"/>
+<circle class="w" cx="7" cy="109" r="1.0"/>
+<circle class="w" cx="755" cy="972" r="2.1"/>
+<circle class="w" cx="9" cy="254" r="2.5"/>
+<circle class="w" cx="687" cy="1053" r="2.2"/>
+<circle class="w" cx="725" cy="785" r="1.6"/>
+<circle class="w" cx="191" cy="35" r="1.4"/>
+<circle class="w" cx="115" cy="22" r="1.2"/>
+<circle class="w" cx="742" cy="1073" r="1.0"/>
+<circle class="w" cx="483" cy="22" r="0.8"/>
+<circle class="w" cx="58" cy="1059" r="2.6"/>
+<circle class="w" cx="762" cy="602" r="1.9"/>
+<circle class="w" cx="763" cy="770" r="0.8"/>
+<circle class="w" cx="532" cy="21" r="1.5"/>
+<circle class="w" cx="400" cy="1075" r="2.6"/>
+<circle class="w" cx="730" cy="631" r="1.9"/>
+<circle class="w" cx="22" cy="16" r="1.6"/>
+<circle class="w" cx="228" cy="2" r="1.2"/>
+<circle class="w" cx="762" cy="313" r="2.3"/>
+<circle class="w" cx="750" cy="1007" r="2.4"/>
+<circle class="w" cx="763" cy="791" r="1.9"/>
+<circle class="w" cx="747" cy="640" r="2.4"/>
+<circle class="w" cx="5" cy="700" r="1.9"/>
+<circle class="w" cx="743" cy="121" r="1.2"/>
+<circle class="w" cx="99" cy="1070" r="1.6"/>
+<circle class="w" cx="11" cy="130" r="1.9"/>
+<circle class="w" cx="118" cy="1074" r="1.5"/>
+<circle class="w" cx="129" cy="1046" r="1.7"/>
+<circle class="w" cx="663" cy="5" r="1.6"/>
+<circle class="w" cx="594" cy="4" r="1.2"/>
+<circle class="w" cx="14" cy="168" r="2.0"/>
+<circle class="w" cx="19" cy="15" r="1.2"/>
+<circle class="w" cx="43" cy="1068" r="1.9"/>
+<circle class="w" cx="156" cy="1058" r="2.5"/>
+<circle class="w" cx="5" cy="126" r="1.6"/>
+<circle class="w" cx="343" cy="1060" r="1.6"/>
+<circle class="w" cx="516" cy="1067" r="1.3"/>
+<circle class="w" cx="25" cy="7" r="1.1"/>
+<circle class="w" cx="348" cy="1074" r="1.1"/>
+<circle class="w" cx="184" cy="9" r="1.4"/>
+<circle class="w" cx="724" cy="12" r="2.5"/>
+<circle class="w" cx="690" cy="1073" r="2.0"/>
+<circle class="w" cx="6" cy="275" r="2.1"/>
+<circle class="w" cx="1" cy="828" r="1.0"/>
+<circle class="w" cx="761" cy="976" r="1.8"/>
+<circle class="w" cx="5" cy="860" r="2.6"/>
+<circle class="w" cx="164" cy="1049" r="2.3"/>
+<circle class="w" cx="686" cy="42" r="1.7"/>
+<circle class="w" cx="25" cy="958" r="2.1"/>
+<circle class="w" cx="583" cy="41" r="0.8"/>
+<circle class="w" cx="710" cy="10" r="0.9"/>
+<circle class="w" cx="266" cy="1063" r="1.4"/>
+<circle class="w" cx="754" cy="962" r="1.2"/>
+<circle class="w" cx="1" cy="70" r="1.1"/>
+<circle class="w" cx="749" cy="1011" r="0.8"/>
+<circle class="w" cx="414" cy="19" r="2.3"/>
+<circle class="w" cx="114" cy="1" r="1.6"/>
+<circle class="w" cx="744" cy="711" r="1.8"/>
+<circle class="w" cx="353" cy="1050" r="2.1"/>
+<circle class="w" cx="374" cy="1078" r="1.1"/>
+<circle class="w" cx="633" cy="2" r="1.0"/>
+<circle class="w" cx="545" cy="1069" r="1.2"/>
+<circle class="w" cx="465" cy="1069" r="1.8"/>
+<circle class="w" cx="1" cy="572" r="2.3"/>
+<circle class="w" cx="300" cy="13" r="2.1"/>
+<circle class="w" cx="27" cy="411" r="1.4"/>
+<circle class="w" cx="3" cy="698" r="2.0"/>
+<circle class="w" cx="424" cy="2" r="1.7"/>
+<circle class="w" cx="2" cy="273" r="1.9"/>
+<circle class="w" cx="84" cy="1076" r="1.8"/>
+<circle class="w" cx="738" cy="1060" r="1.8"/>
+<circle class="w" cx="760" cy="915" r="1.1"/>
+<circle class="w" cx="13" cy="504" r="2.5"/>
+<circle class="w" cx="750" cy="35" r="1.8"/>
+<circle class="w" cx="1" cy="23" r="1.3"/>
+<circle class="w" cx="4" cy="989" r="1.3"/>
+<circle class="w" cx="761" cy="913" r="2.5"/>
+<circle class="w" cx="628" cy="20" r="2.4"/>
+<circle class="w" cx="18" cy="84" r="1.9"/>
+<circle class="w" cx="277" cy="9" r="1.9"/>
+<circle class="w" cx="746" cy="45" r="2.5"/>
+<circle class="w" cx="18" cy="347" r="0.9"/>
+<circle class="w" cx="383" cy="1067" r="2.1"/>
+<circle class="w" cx="15" cy="1044" r="1.1"/>
+<circle class="w" cx="86" cy="1078" r="2.5"/>
+<circle class="w" cx="555" cy="6" r="1.9"/>
+<circle class="w" cx="36" cy="9" r="2.3"/>
+<circle class="w" cx="31" cy="1" r="2.2"/>
+<circle class="w" cx="8" cy="739" r="2.1"/>
+<circle class="w" cx="763" cy="68" r="1.8"/>
+<circle class="w" cx="23" cy="643" r="0.9"/>
+<circle class="w" cx="750" cy="16" r="2.4"/>
+<circle class="w" cx="645" cy="1075" r="0.9"/>
+<circle class="w" cx="143" cy="1073" r="1.8"/>
+<circle class="w" cx="10" cy="112" r="2.3"/>
+<circle class="w" cx="19" cy="1072" r="1.8"/>
+<circle class="w" cx="744" cy="535" r="1.9"/>
+<circle class="w" cx="743" cy="328" r="0.9"/>
+<circle class="w" cx="9" cy="222" r="2.2"/>
+<circle class="w" cx="343" cy="10" r="0.9"/>
+<circle class="w" cx="256" cy="1074" r="1.1"/>
+<circle class="w" cx="743" cy="504" r="2.4"/>
+<circle class="w" cx="649" cy="1063" r="1.3"/>
+<circle class="w" cx="3" cy="566" r="1.4"/>
+<circle class="w" cx="648" cy="1071" r="2.0"/>
+<circle class="w" cx="755" cy="620" r="1.6"/>
+<circle class="w" cx="4" cy="699" r="1.7"/>
+<circle class="w" cx="735" cy="1061" r="1.7"/>
+<circle class="w" cx="746" cy="329" r="2.0"/>
+<circle class="w" cx="226" cy="1063" r="1.3"/>
+<circle class="w" cx="756" cy="413" r="1.2"/>
+<circle class="w" cx="521" cy="18" r="1.8"/>
+<circle class="w" cx="691" cy="14" r="1.9"/>
+<circle class="w" cx="348" cy="12" r="1.9"/>
+<circle class="w" cx="5" cy="180" r="1.1"/>
+<circle class="w" cx="637" cy="1071" r="1.6"/>
+<circle class="w" cx="493" cy="12" r="0.8"/>
+<circle class="w" cx="245" cy="1075" r="1.3"/>
+<circle class="w" cx="278" cy="1058" r="1.4"/>
+<circle class="w" cx="738" cy="684" r="1.2"/>
+<circle class="w" cx="593" cy="23" r="2.1"/>
+<circle class="w" cx="207" cy="13" r="2.5"/>
+<circle class="w" cx="6" cy="18" r="2.4"/>
+<circle class="w" cx="485" cy="11" r="2.2"/>
+<circle class="w" cx="759" cy="938" r="1.8"/>
+<circle class="w" cx="6" cy="1064" r="2.5"/>
+<circle class="w" cx="15" cy="455" r="2.4"/>
+<circle class="w" cx="758" cy="704" r="1.8"/>
+<circle class="w" cx="549" cy="10" r="0.9"/>
+<circle class="w" cx="708" cy="5" r="2.4"/>
+<circle class="w" cx="297" cy="1068" r="1.5"/>
+<circle class="w" cx="246" cy="17" r="1.9"/>
+<circle class="w" cx="145" cy="1064" r="0.9"/>
+<circle class="w" cx="753" cy="55" r="1.6"/>
+<circle class="w" cx="653" cy="1076" r="2.3"/>
+<circle class="w" cx="453" cy="4" r="1.1"/>
+<circle class="w" cx="440" cy="31" r="2.1"/>
+<circle class="w" cx="355" cy="1055" r="1.2"/>
+<circle class="w" cx="756" cy="1028" r="1.7"/>
+<circle class="w" cx="230" cy="1075" r="1.7"/>
+<circle class="w" cx="306" cy="4" r="2.0"/>
+<circle class="w" cx="763" cy="683" r="0.9"/>
+<circle class="w" cx="22" cy="657" r="2.5"/>
+<circle class="w" cx="208" cy="1071" r="1.9"/>
+<circle class="w" cx="19" cy="650" r="1.1"/>
+<circle class="w" cx="366" cy="17" r="1.1"/>
+<circle class="w" cx="8" cy="741" r="0.9"/>
+<circle class="w" cx="338" cy="1062" r="1.4"/>
+<circle class="w" cx="62" cy="1" r="1.3"/>
+<circle class="w" cx="762" cy="368" r="0.8"/>
+<circle class="w" cx="9" cy="162" r="1.0"/>
+<circle class="w" cx="244" cy="1069" r="2.1"/>
+<circle class="w" cx="226" cy="1067" r="1.3"/>
+<circle class="w" cx="756" cy="346" r="1.4"/>
+<circle class="w" cx="553" cy="1061" r="2.0"/>
+<circle class="w" cx="2" cy="242" r="2.6"/>
+<circle class="w" cx="743" cy="767" r="1.7"/>
+<circle class="w" cx="2" cy="241" r="1.9"/>
+<circle class="w" cx="506" cy="2" r="2.3"/>
+<circle class="w" cx="569" cy="1073" r="1.9"/>
+<circle class="w" cx="6" cy="1036" r="1.9"/>
+<circle class="w" cx="751" cy="168" r="1.4"/>
+<circle class="w" cx="140" cy="10" r="2.3"/>
+<circle class="w" cx="76" cy="1068" r="1.9"/>
+<circle class="w" cx="753" cy="929" r="2.4"/>
+<circle class="w" cx="327" cy="1068" r="1.0"/>
+<circle class="w" cx="480" cy="1" r="1.0"/>
+<circle class="w" cx="70" cy="1064" r="1.9"/>
+<circle class="w" cx="1" cy="220" r="1.7"/>
+<circle class="w" cx="757" cy="995" r="1.5"/>
+<circle class="w" cx="738" cy="1059" r="1.5"/>
+<circle class="w" cx="280" cy="8" r="2.2"/>
+<circle class="w" cx="454" cy="0" r="1.1"/>
+<circle class="w" cx="759" cy="467" r="1.5"/>
+<circle class="w" cx="8" cy="1058" r="1.5"/>
+<circle class="w" cx="0" cy="70" r="1.4"/>
+<circle class="w" cx="617" cy="1059" r="1.5"/>
+<circle class="w" cx="103" cy="18" r="1.8"/>
+<circle class="w" cx="243" cy="2" r="1.1"/>
+<circle class="w" cx="529" cy="1064" r="1.2"/>
+<circle class="w" cx="24" cy="698" r="1.4"/>
+<circle class="w" cx="5" cy="92" r="2.0"/>
+<circle class="w" cx="751" cy="571" r="2.3"/>
+<circle class="w" cx="6" cy="981" r="1.1"/>
+<circle class="w" cx="484" cy="1070" r="1.5"/>
+<circle class="w" cx="35" cy="10" r="1.5"/>
+<circle class="w" cx="3" cy="467" r="2.3"/>
+<circle class="w" cx="728" cy="122" r="1.4"/>
+<circle class="w" cx="377" cy="9" r="1.3"/>
+<circle class="w" cx="762" cy="1057" r="1.7"/>
+<circle class="w" cx="620" cy="1077" r="2.2"/>
+<circle class="w" cx="250" cy="1067" r="1.9"/>
+<circle class="w" cx="424" cy="7" r="2.3"/>
+<circle class="w" cx="14" cy="639" r="1.4"/>
+<circle class="w" cx="511" cy="1066" r="1.3"/>
+<circle class="w" cx="761" cy="774" r="2.4"/>
+<circle class="w" cx="15" cy="107" r="2.1"/>
+<circle class="w" cx="477" cy="5" r="1.5"/>
+<circle class="w" cx="466" cy="1071" r="1.2"/>
+<circle class="w" cx="742" cy="440" r="1.7"/>
+<circle class="w" cx="572" cy="4" r="1.4"/>
+<circle class="w" cx="751" cy="217" r="2.6"/>
+<circle class="w" cx="736" cy="627" r="1.1"/>
+<circle class="w" cx="402" cy="1073" r="0.9"/>
+<circle class="w" cx="17" cy="563" r="1.1"/>
+<circle class="w" cx="761" cy="348" r="1.4"/>
+<circle class="w" cx="732" cy="751" r="1.0"/>
+<circle class="w" cx="749" cy="694" r="1.4"/>
+<circle class="w" cx="2" cy="214" r="1.0"/>
+<circle class="w" cx="127" cy="1065" r="1.7"/>
+<circle class="w" cx="21" cy="957" r="2.5"/>
+<circle class="w" cx="250" cy="29" r="1.1"/>
+<circle class="w" cx="398" cy="2" r="1.1"/>
+<circle class="w" cx="437" cy="9" r="2.1"/>
+<circle class="w" cx="751" cy="45" r="1.2"/>
+<circle class="w" cx="731" cy="948" r="1.1"/>
+<circle class="w" cx="467" cy="1065" r="0.9"/>
+<circle class="w" cx="755" cy="429" r="1.8"/>
+<circle class="w" cx="31" cy="1070" r="1.9"/>
+<circle class="w" cx="758" cy="740" r="0.9"/>
+<circle class="w" cx="7" cy="924" r="1.9"/>
+<circle class="w" cx="60" cy="1060" r="0.8"/>
+<circle class="w" cx="734" cy="487" r="1.5"/>
+<circle class="w" cx="19" cy="936" r="1.8"/>
+<circle class="w" cx="3" cy="567" r="1.8"/>
+<circle class="w" cx="463" cy="1" r="0.9"/>
+<circle class="w" cx="56" cy="6" r="2.2"/>
+<circle class="w" cx="358" cy="1036" r="0.8"/>
+<circle class="w" cx="760" cy="837" r="2.5"/>
+<circle class="w" cx="272" cy="10" r="1.5"/>
+<circle class="w" cx="14" cy="1070" r="2.5"/>
+<circle class="w" cx="759" cy="392" r="1.1"/>
+<circle class="w" cx="2" cy="484" r="1.6"/>
+<circle class="w" cx="1" cy="562" r="2.4"/>
+<circle class="w" cx="18" cy="853" r="0.9"/>
+<circle class="w" cx="121" cy="1077" r="1.4"/>
+<circle class="w" cx="626" cy="1056" r="1.2"/>
+<circle class="w" cx="758" cy="1074" r="2.1"/>
+<circle class="w" cx="359" cy="1062" r="2.2"/>
+<circle class="w" cx="760" cy="14" r="0.8"/>
+<circle class="w" cx="678" cy="13" r="2.2"/>
+<circle class="w" cx="623" cy="1064" r="1.8"/>
+<circle class="w" cx="545" cy="5" r="1.4"/>
+<circle class="w" cx="750" cy="502" r="2.2"/>
+<circle class="w" cx="103" cy="1054" r="2.2"/>
+<circle class="w" cx="746" cy="226" r="1.0"/>
+<circle class="w" cx="757" cy="165" r="1.2"/>
+<circle class="w" cx="757" cy="1" r="1.0"/>
+<circle class="w" cx="31" cy="157" r="2.6"/>
+<circle class="w" cx="594" cy="1069" r="1.6"/>
+<circle class="w" cx="484" cy="19" r="1.8"/>
+<circle class="w" cx="74" cy="10" r="2.0"/>
+<circle class="w" cx="488" cy="1064" r="2.2"/>
+<circle class="w" cx="749" cy="298" r="2.4"/>
+<circle class="w" cx="729" cy="706" r="1.9"/>
+<circle class="w" cx="20" cy="257" r="1.2"/>
+<circle class="w" cx="36" cy="6" r="1.0"/>
+<circle class="w" cx="342" cy="1059" r="1.2"/>
+<circle class="w" cx="727" cy="271" r="1.2"/>
+<circle class="w" cx="748" cy="822" r="1.5"/>
+<circle class="w" cx="3" cy="216" r="2.3"/>
+<circle class="w" cx="2" cy="790" r="1.7"/>
+<circle class="w" cx="581" cy="1069" r="1.9"/>
+<circle class="w" cx="11" cy="763" r="1.9"/>
+<circle class="w" cx="39" cy="930" r="1.7"/>
+<circle class="w" cx="154" cy="2" r="1.7"/>
+<circle class="w" cx="413" cy="1067" r="1.6"/>
+<circle class="w" cx="1" cy="322" r="1.4"/>
+<circle class="w" cx="233" cy="1071" r="1.7"/>
+<circle class="w" cx="11" cy="831" r="2.2"/>
+<circle class="w" cx="19" cy="662" r="2.3"/>
+<circle class="w" cx="637" cy="1072" r="1.6"/>
+<circle class="w" cx="11" cy="357" r="1.5"/>
+<circle class="w" cx="747" cy="446" r="1.6"/>
+<circle class="w" cx="28" cy="323" r="2.2"/>
+<circle class="w" cx="699" cy="21" r="1.5"/>
+<circle class="w" cx="2" cy="856" r="1.6"/>
+<circle class="w" cx="15" cy="646" r="1.6"/>
+<circle class="w" cx="738" cy="379" r="1.0"/>
+<circle class="w" cx="125" cy="12" r="2.1"/>
+<circle class="w" cx="496" cy="1053" r="2.5"/>
+<circle class="w" cx="474" cy="3" r="2.3"/>
+<circle class="w" cx="531" cy="9" r="2.4"/>
+<circle class="w" cx="737" cy="1002" r="2.2"/>
+<circle class="w" cx="11" cy="778" r="1.7"/>
+<circle class="w" cx="104" cy="5" r="1.1"/>
+<circle class="w" cx="123" cy="9" r="1.7"/>
+<circle class="w" cx="489" cy="13" r="1.8"/>
+<circle class="w" cx="17" cy="1072" r="1.8"/>
+<circle class="w" cx="737" cy="559" r="1.7"/>
+<circle class="w" cx="750" cy="596" r="2.3"/>
+<circle class="w" cx="12" cy="5" r="1.5"/>
+<circle class="w" cx="190" cy="1063" r="2.0"/>
+<circle class="w" cx="182" cy="1064" r="2.6"/>
+<circle class="w" cx="5" cy="963" r="1.3"/>
+<circle class="w" cx="10" cy="380" r="1.9"/>
+<circle class="w" cx="758" cy="358" r="1.1"/>
+<circle class="w" cx="27" cy="1059" r="1.4"/>
+<circle class="w" cx="745" cy="648" r="2.1"/>
+<circle class="w" cx="98" cy="1" r="1.0"/>
+<circle class="w" cx="461" cy="4" r="1.5"/>
+<circle class="w" cx="484" cy="16" r="1.9"/>
+<circle class="w" cx="749" cy="574" r="1.5"/>
+<circle class="w" cx="295" cy="1046" r="1.3"/>
+<circle class="w" cx="514" cy="29" r="2.1"/>
+<circle class="w" cx="737" cy="41" r="1.0"/>
+<circle class="w" cx="330" cy="1074" r="1.2"/>
+<circle class="w" cx="759" cy="10" r="1.8"/>
+<circle class="w" cx="593" cy="1071" r="2.0"/>
+<circle class="w" cx="490" cy="1066" r="2.2"/>
+<circle class="w" cx="9" cy="1060" r="1.8"/>
+<circle class="w" cx="54" cy="1074" r="2.5"/>
+<circle class="w" cx="760" cy="12" r="1.3"/>
+<circle class="w" cx="3" cy="600" r="1.4"/>
+<circle class="w" cx="13" cy="657" r="1.7"/>
+<circle class="w" cx="2" cy="820" r="2.6"/>
+<circle class="w" cx="303" cy="6" r="0.9"/>
+<circle class="w" cx="4" cy="4" r="2.3"/>
+<circle class="w" cx="754" cy="933" r="1.9"/>
+<circle class="w" cx="6" cy="201" r="2.5"/>
+<circle class="w" cx="3" cy="487" r="2.3"/>
+<circle class="w" cx="751" cy="619" r="1.8"/>
+<circle class="w" cx="387" cy="12" r="1.3"/>
+<circle class="w" cx="583" cy="1063" r="0.8"/>
+<circle class="w" cx="606" cy="1" r="1.2"/>
+<circle class="w" cx="745" cy="557" r="2.3"/>
+<circle class="w" cx="14" cy="450" r="1.2"/>
+<circle class="w" cx="593" cy="1075" r="0.9"/>
+<circle class="w" cx="6" cy="998" r="2.3"/>
+<circle class="w" cx="7" cy="247" r="1.9"/>
+<circle class="w" cx="751" cy="893" r="1.7"/>
+<circle class="w" cx="23" cy="711" r="2.2"/>
+<circle class="w" cx="13" cy="975" r="2.0"/>
+<circle class="w" cx="23" cy="8" r="1.6"/>
+<circle class="w" cx="152" cy="11" r="0.9"/>
+<circle class="w" cx="2" cy="345" r="2.5"/>
+<circle class="w" cx="24" cy="342" r="2.3"/>
+<circle class="w" cx="468" cy="1071" r="2.5"/>
+<circle class="w" cx="568" cy="1070" r="1.7"/>
+<circle class="w" cx="754" cy="583" r="1.3"/>
+<circle class="w" cx="16" cy="1075" r="1.5"/>
+<circle class="w" cx="2" cy="272" r="2.1"/>
+<circle class="w" cx="9" cy="862" r="1.9"/>
+<circle class="w" cx="19" cy="4" r="2.1"/>
+<circle class="w" cx="650" cy="11" r="1.5"/>
+<circle class="w" cx="740" cy="546" r="2.0"/>
+<circle class="w" cx="639" cy="8" r="0.9"/>
+<circle class="w" cx="612" cy="1077" r="2.1"/>
+<circle class="w" cx="11" cy="794" r="2.2"/>
+<circle class="w" cx="749" cy="427" r="2.4"/>
+<circle class="w" cx="1" cy="454" r="1.8"/>
+<circle class="w" cx="299" cy="1030" r="1.8"/>
+<circle class="w" cx="1" cy="17" r="0.9"/>
+<circle class="w" cx="43" cy="1073" r="1.5"/>
+<circle class="w" cx="492" cy="1" r="1.0"/>
+<circle class="w" cx="754" cy="1059" r="2.0"/>
+<circle class="w" cx="213" cy="1071" r="0.9"/>
+<circle class="w" cx="757" cy="971" r="2.5"/>
+<circle class="w" cx="319" cy="1063" r="1.1"/>
+<circle class="w" cx="741" cy="696" r="2.5"/>
+<circle class="w" cx="759" cy="323" r="1.0"/>
+<circle class="w" cx="4" cy="537" r="1.8"/>
+<circle class="w" cx="260" cy="1060" r="1.0"/>
+<circle class="w" cx="763" cy="540" r="1.5"/>
+<circle class="w" cx="16" cy="550" r="1.6"/>
+<circle class="w" cx="13" cy="18" r="1.5"/>
+<circle class="w" cx="732" cy="1037" r="1.8"/>
+<circle class="w" cx="287" cy="1059" r="2.0"/>
+<circle class="w" cx="291" cy="1074" r="0.8"/>
+<circle class="w" cx="682" cy="20" r="1.5"/>
+<circle class="w" cx="11" cy="982" r="1.0"/>
+<circle class="w" cx="614" cy="1074" r="1.1"/>
+<circle class="w" cx="681" cy="4" r="1.9"/>
+<circle class="w" cx="741" cy="1004" r="1.1"/>
+<circle class="w" cx="523" cy="1074" r="1.5"/>
+<circle class="w" cx="757" cy="565" r="2.5"/>
+<circle class="w" cx="276" cy="1064" r="2.4"/>
+<circle class="w" cx="555" cy="8" r="2.5"/>
+<circle class="w" cx="15" cy="347" r="1.0"/>
+<circle class="w" cx="481" cy="1046" r="1.9"/>
+<circle class="w" cx="230" cy="1055" r="1.4"/>
+<circle class="w" cx="4" cy="516" r="2.1"/>
+<circle class="w" cx="669" cy="1073" r="1.3"/>
+<circle class="w" cx="323" cy="6" r="1.1"/>
+<circle class="w" cx="704" cy="1042" r="1.2"/>
+<circle class="w" cx="391" cy="1072" r="2.3"/>
+<circle class="w" cx="403" cy="0" r="1.4"/>
+<circle class="w" cx="40" cy="900" r="1.7"/>
+<circle class="w" cx="40" cy="889" r="1.7"/>
+<circle class="w" cx="761" cy="578" r="1.7"/>
+<circle class="w" cx="754" cy="1063" r="2.3"/>
+<circle class="w" cx="396" cy="19" r="0.9"/>
+<circle class="w" cx="725" cy="1077" r="1.3"/>
+<circle class="w" cx="14" cy="599" r="1.6"/>
+<circle class="w" cx="384" cy="14" r="1.3"/>
+<circle class="w" cx="5" cy="1077" r="1.4"/>
+<circle class="w" cx="553" cy="1071" r="2.0"/>
+<circle class="w" cx="9" cy="852" r="2.3"/>
+<circle class="w" cx="19" cy="933" r="2.1"/>
+<circle class="w" cx="757" cy="315" r="1.9"/>
+<circle class="w" cx="162" cy="8" r="2.5"/>
+<circle class="w" cx="26" cy="745" r="1.4"/>
+<circle class="w" cx="89" cy="2" r="1.3"/>
+<circle class="w" cx="21" cy="725" r="1.0"/>
+<circle class="w" cx="342" cy="16" r="1.5"/>
+<circle class="w" cx="747" cy="22" r="2.2"/>
+<circle class="w" cx="411" cy="1065" r="1.0"/>
+<circle class="w" cx="170" cy="2" r="2.5"/>
+<circle class="w" cx="760" cy="329" r="1.8"/>
+<circle class="w" cx="753" cy="684" r="1.7"/>
+<circle class="w" cx="15" cy="873" r="1.9"/>
+<circle class="w" cx="735" cy="14" r="1.7"/>
+<circle class="w" cx="742" cy="969" r="2.1"/>
+<circle class="w" cx="36" cy="17" r="2.2"/>
+<circle class="w" cx="199" cy="37" r="0.9"/>
+<circle class="w" cx="1" cy="411" r="1.4"/>
+<circle class="w" cx="760" cy="303" r="2.2"/>
+<circle class="w" cx="319" cy="1057" r="1.2"/>
+<circle class="w" cx="134" cy="1069" r="0.9"/>
+<circle class="w" cx="729" cy="7" r="2.3"/>
+<circle class="w" cx="210" cy="1072" r="2.0"/>
+<circle class="w" cx="233" cy="16" r="1.4"/>
+<circle class="w" cx="4" cy="632" r="2.0"/>
+<circle class="w" cx="14" cy="140" r="2.0"/>
+<circle class="w" cx="762" cy="567" r="1.0"/>
+<circle class="w" cx="293" cy="1053" r="1.8"/>
+<circle class="w" cx="750" cy="241" r="2.1"/>
+<circle class="w" cx="46" cy="1059" r="1.4"/>
+<circle class="w" cx="15" cy="1058" r="1.2"/>
+<circle class="w" cx="33" cy="212" r="1.7"/>
+<circle class="w" cx="341" cy="14" r="2.2"/>
+<circle class="w" cx="23" cy="537" r="2.2"/>
+<circle class="w" cx="313" cy="3" r="2.0"/>
+<circle class="w" cx="13" cy="683" r="1.6"/>
+<circle class="w" cx="751" cy="591" r="1.4"/>
+<circle class="w" cx="565" cy="11" r="2.2"/>
+<circle class="w" cx="115" cy="1071" r="2.5"/>
+<circle class="w" cx="21" cy="724" r="1.7"/>
+<circle class="w" cx="220" cy="1050" r="2.1"/>
+<circle class="w" cx="269" cy="1065" r="1.8"/>
+<circle class="w" cx="8" cy="576" r="1.6"/>
+<circle class="w" cx="436" cy="1065" r="2.3"/>
+<circle class="w" cx="443" cy="10" r="2.0"/>
+<circle class="w" cx="1" cy="544" r="1.0"/>
+<circle class="w" cx="759" cy="604" r="1.2"/>
+<circle class="w" cx="2" cy="493" r="2.5"/>
+<circle class="w" cx="759" cy="198" r="2.5"/>
+<circle class="w" cx="0" cy="879" r="2.4"/>
+<circle class="w" cx="750" cy="52" r="0.9"/>
+<circle class="w" cx="2" cy="975" r="1.3"/>
+<circle class="w" cx="746" cy="59" r="1.5"/>
+<circle class="w" cx="272" cy="1056" r="2.3"/>
+<circle class="w" cx="6" cy="20" r="2.5"/>
+<circle class="w" cx="644" cy="1048" r="2.4"/>
+<circle class="w" cx="360" cy="7" r="1.4"/>
+<circle class="w" cx="31" cy="1075" r="1.7"/>
+<circle class="w" cx="13" cy="909" r="1.9"/>
+<circle class="w" cx="124" cy="1069" r="2.2"/>
+<circle class="w" cx="761" cy="1071" r="2.2"/>
+<circle class="w" cx="720" cy="1070" r="1.8"/>
+<circle class="w" cx="581" cy="1074" r="1.5"/>
+<circle class="w" cx="448" cy="1069" r="2.2"/>
+<circle class="w" cx="390" cy="1065" r="1.5"/>
+<circle class="w" cx="2" cy="137" r="2.1"/>
+<circle class="w" cx="754" cy="715" r="1.2"/>
+<circle class="w" cx="761" cy="595" r="1.5"/>
+<circle class="w" cx="763" cy="727" r="1.7"/>
+<circle class="w" cx="758" cy="685" r="2.3"/>
+<circle class="w" cx="171" cy="27" r="2.5"/>
+<circle class="w" cx="227" cy="1070" r="1.2"/>
+<circle class="w" cx="19" cy="818" r="2.4"/>
+<circle class="w" cx="717" cy="2" r="2.1"/>
+<circle class="w" cx="175" cy="1059" r="1.5"/>
+<circle class="w" cx="369" cy="1038" r="0.9"/>
+<circle class="w" cx="258" cy="4" r="1.9"/>
+<circle class="w" cx="393" cy="6" r="1.0"/>
+<circle class="w" cx="46" cy="74" r="1.6"/>
+<circle class="w" cx="148" cy="1071" r="1.4"/>
+<circle class="w" cx="31" cy="82" r="2.0"/>
+<circle class="w" cx="17" cy="836" r="1.5"/>
+<circle class="w" cx="742" cy="728" r="1.0"/>
+<circle class="w" cx="144" cy="1063" r="2.0"/>
+<circle class="w" cx="754" cy="5" r="1.4"/>
+<circle class="w" cx="536" cy="19" r="2.2"/>
+<circle class="w" cx="719" cy="3" r="2.1"/>
+<circle class="w" cx="11" cy="483" r="1.9"/>
+<circle class="w" cx="751" cy="822" r="2.1"/>
+<circle class="w" cx="13" cy="467" r="1.5"/>
+<circle class="w" cx="17" cy="340" r="1.9"/>
+<circle class="w" cx="5" cy="579" r="1.9"/>
+<circle class="w" cx="162" cy="1075" r="1.4"/>
+<circle class="w" cx="11" cy="677" r="2.5"/>
+<circle class="w" cx="663" cy="11" r="2.5"/>
+<circle class="w" cx="93" cy="1056" r="2.4"/>
+<circle class="w" cx="296" cy="1066" r="1.8"/>
+<circle class="w" cx="747" cy="247" r="1.3"/>
+<circle class="w" cx="20" cy="1068" r="1.0"/>
+<circle class="w" cx="27" cy="255" r="1.4"/>
+<circle class="w" cx="21" cy="579" r="1.4"/>
+<circle class="w" cx="621" cy="1078" r="1.6"/>
+<circle class="w" cx="603" cy="6" r="1.9"/>
+<circle class="w" cx="33" cy="67" r="1.3"/>
+<circle class="w" cx="2" cy="10" r="1.3"/>
+<circle class="w" cx="28" cy="1060" r="0.9"/>
+<circle class="w" cx="698" cy="19" r="1.1"/>
+<circle class="w" cx="17" cy="318" r="2.6"/>
+<circle class="w" cx="446" cy="14" r="2.5"/>
+<circle class="w" cx="81" cy="1056" r="1.0"/>
+<circle class="w" cx="599" cy="13" r="2.4"/>
+<circle class="w" cx="1" cy="470" r="2.3"/>
+<circle class="w" cx="9" cy="731" r="0.8"/>
+<circle class="w" cx="106" cy="1077" r="2.4"/>
+<circle class="w" cx="754" cy="495" r="2.0"/>
+<circle class="w" cx="743" cy="258" r="1.7"/>
+<circle class="w" cx="18" cy="429" r="1.4"/>
+<circle class="w" cx="6" cy="412" r="1.6"/>
+<circle class="w" cx="192" cy="2" r="1.0"/>
+<circle class="w" cx="745" cy="699" r="1.2"/>
+<circle class="w" cx="634" cy="1051" r="1.9"/>
+<circle class="w" cx="746" cy="795" r="2.4"/>
+<circle class="w" cx="643" cy="1066" r="2.5"/>
+<circle class="w" cx="686" cy="1068" r="1.7"/>
+<circle class="w" cx="20" cy="399" r="1.2"/>
+<circle class="w" cx="761" cy="895" r="2.5"/>
+<circle class="w" cx="18" cy="984" r="2.4"/>
+<circle class="w" cx="197" cy="13" r="2.3"/>
+<circle class="w" cx="80" cy="1056" r="1.1"/>
+<circle class="w" cx="467" cy="1066" r="2.2"/>
+<circle class="w" cx="752" cy="726" r="2.0"/>
+<circle class="w" cx="10" cy="4" r="1.1"/>
+<circle class="w" cx="608" cy="1066" r="2.1"/>
+<circle class="w" cx="750" cy="760" r="2.3"/>
+<circle class="w" cx="6" cy="2" r="1.5"/>
+<circle class="w" cx="742" cy="344" r="1.2"/>
+<circle class="w" cx="24" cy="934" r="1.5"/>
+<circle class="w" cx="8" cy="6" r="2.2"/>
+<circle class="w" cx="9" cy="692" r="1.8"/>
+<circle class="w" cx="8" cy="977" r="2.3"/>
+<circle class="w" cx="590" cy="1059" r="1.4"/>
+<circle class="w" cx="387" cy="8" r="1.7"/>
+<circle class="w" cx="15" cy="187" r="1.5"/>
+<circle class="w" cx="7" cy="385" r="0.9"/>
+<circle class="w" cx="25" cy="812" r="1.1"/>
+<circle class="w" cx="16" cy="324" r="1.6"/>
+<circle class="w" cx="761" cy="617" r="1.3"/>
+<circle class="w" cx="0" cy="806" r="1.3"/>
+<circle class="w" cx="760" cy="241" r="1.8"/>
+<circle class="w" cx="17" cy="1045" r="2.5"/>
+<circle class="w" cx="26" cy="887" r="1.2"/>
+<circle class="w" cx="484" cy="2" r="1.5"/>
+<circle class="w" cx="757" cy="228" r="0.9"/>
+<circle class="w" cx="9" cy="11" r="0.8"/>
+<circle class="w" cx="10" cy="959" r="2.1"/>
+<circle class="w" cx="1" cy="159" r="2.4"/>
+<circle class="w" cx="46" cy="8" r="1.3"/>
+<circle class="w" cx="761" cy="1029" r="2.4"/>
+<circle class="w" cx="556" cy="1057" r="0.8"/>
+<circle class="w" cx="349" cy="1057" r="1.7"/>
+<circle class="w" cx="54" cy="10" r="2.4"/>
+<circle class="w" cx="750" cy="632" r="1.3"/>
+<circle class="w" cx="755" cy="123" r="1.7"/>
+<circle class="w" cx="27" cy="576" r="2.6"/>
+<circle class="w" cx="4" cy="443" r="2.3"/>
+<circle class="w" cx="2" cy="75" r="1.6"/>
+<circle class="w" cx="8" cy="279" r="1.2"/>
+<circle class="w" cx="10" cy="376" r="0.8"/>
+<circle class="w" cx="22" cy="442" r="2.0"/>
+<circle class="w" cx="756" cy="1078" r="2.1"/>
+<circle class="w" cx="13" cy="890" r="1.2"/>
+<circle class="w" cx="14" cy="507" r="2.3"/>
+<circle class="w" cx="716" cy="2" r="1.0"/>
+<circle class="w" cx="7" cy="65" r="2.3"/>
+<circle class="w" cx="748" cy="79" r="1.2"/>
+<circle class="w" cx="17" cy="531" r="1.6"/>
+<circle class="w" cx="664" cy="2" r="1.4"/>
+<circle class="w" cx="486" cy="1068" r="1.0"/>
+<circle class="w" cx="755" cy="729" r="2.5"/>
+<circle class="w" cx="24" cy="490" r="1.5"/>
+<circle class="w" cx="276" cy="1066" r="2.6"/>
+<circle class="w" cx="640" cy="7" r="2.3"/>
+<circle class="w" cx="32" cy="834" r="2.4"/>
+<circle class="w" cx="2" cy="321" r="2.4"/>
+<circle class="w" cx="451" cy="1065" r="2.5"/>
+<circle class="w" cx="760" cy="1073" r="2.0"/>
+<use href="#flake" transform="translate(40 95) rotate(41) scale(0.8)"/>
+<use href="#flake" transform="translate(62 172) rotate(31) scale(0.6)"/>
+<use href="#flake" transform="translate(135 230) rotate(29) scale(1.05)"/>
+<use href="#flake" transform="translate(195 72) rotate(31) scale(0.7)"/>
+<use href="#flake" transform="translate(452 45) rotate(58) scale(0.95)"/>
+<use href="#flake" transform="translate(575 45) rotate(50) scale(0.7)"/>
+<use href="#flake" transform="translate(710 135) rotate(35) scale(0.95)"/>
+<use href="#flake" transform="translate(732 238) rotate(50) scale(0.825)"/>
+<use href="#flake" transform="translate(378 148) rotate(9) scale(0.6)"/>
+<use href="#flake" transform="translate(557 170) rotate(25) scale(0.5)"/>
+<use href="#flake" transform="translate(33 318) rotate(13) scale(0.55)"/>
+<use href="#flake" transform="translate(25 380) rotate(49) scale(0.375)"/>
+<use href="#flake" transform="translate(90 555) rotate(2) scale(0.75)"/>
+<use href="#flake" transform="translate(158 610) rotate(38) scale(0.75)"/>
+<use href="#flake" transform="translate(85 648) rotate(5) scale(0.55)"/>
+<use href="#flake" transform="translate(138 866) rotate(2) scale(0.925)"/>
+<use href="#flake" transform="translate(48 888) rotate(52) scale(0.5)"/>
+<use href="#flake" transform="translate(105 965) rotate(59) scale(0.75)"/>
+<use href="#flake" transform="translate(35 1030) rotate(56) scale(0.7)"/>
+<use href="#flake" transform="translate(298 995) rotate(54) scale(0.55)"/>
+<use href="#flake" transform="translate(505 1040) rotate(40) scale(0.7)"/>
+<use href="#flake" transform="translate(610 880) rotate(20) scale(1.0)"/>
+<use href="#flake" transform="translate(710 795) rotate(32) scale(0.75)"/>
+<use href="#flake" transform="translate(705 690) rotate(58) scale(1.1)"/>
+<use href="#flake" transform="translate(737 530) rotate(22) scale(0.5)"/>
+<use href="#flake" transform="translate(735 465) rotate(37) scale(0.625)"/>
+<use href="#flake" transform="translate(718 975) rotate(21) scale(0.55)"/>
+<use href="#flake" transform="translate(648 560) rotate(3) scale(0.375)"/>
+<use href="#spark" transform="translate(360 67) rotate(0) scale(1.6)"/>
+<use href="#spark" transform="translate(160 163) rotate(0) scale(1.0)"/>
+<use href="#spark" transform="translate(468 190) rotate(0) scale(1.4)"/>
+<use href="#spark" transform="translate(585 275) rotate(0) scale(1.4)"/>
+<use href="#spark" transform="translate(655 204) rotate(0) scale(1.4)"/>
+<use href="#spark" transform="translate(602 218) rotate(0) scale(0.8)"/>
+<use href="#spark" transform="translate(706 72) rotate(0) scale(1.5)"/>
+<use href="#spark" transform="translate(83 291) rotate(0) scale(1.4)"/>
+<use href="#spark" transform="translate(660 495) rotate(0) scale(1.6)"/>
+<use href="#spark" transform="translate(70 815) rotate(0) scale(1.2)"/>
+<use href="#spark" transform="translate(352 1038) rotate(0) scale(1.3)"/>
+<use href="#spark" transform="translate(542 1006) rotate(0) scale(1.3)"/>
+<use href="#spark" transform="translate(530 842) rotate(0) scale(1.0)"/>
+<use href="#spark" transform="translate(265 105) rotate(0) scale(1.4)"/>
+<use href="#spark" transform="translate(648 555) rotate(0) scale(1.2)"/>
+<circle class="w" cx="147" cy="45" r="4"/>
+<circle class="w" cx="313" cy="80" r="8"/>
+<circle class="w" cx="652" cy="75" r="4"/>
+<circle class="w" cx="99" cy="103" r="6"/>
+<circle class="w" cx="97" cy="190" r="6"/>
+<circle class="w" cx="68" cy="236" r="4"/>
+<circle class="w" cx="368" cy="227" r="5"/>
+<circle class="w" cx="496" cy="238" r="3"/>
+<circle class="w" cx="654" cy="377" r="6"/>
+<circle class="w" cx="76" cy="463" r="9"/>
+<circle class="w" cx="79" cy="510" r="4"/>
+<circle class="w" cx="150" cy="520" r="3"/>
+<circle class="w" cx="43" cy="665" r="6"/>
+<circle class="w" cx="690" cy="620" r="9"/>
+<circle class="w" cx="668" cy="840" r="5"/>
+<circle class="w" cx="60" cy="745" r="4"/>
+<circle class="w" cx="470" cy="1000" r="4"/>
+<circle class="w" cx="215" cy="1040" r="5"/>
+<circle class="w" cx="645" cy="1010" r="3"/>
+<circle class="w" cx="520" cy="200" r="3"/>
+<circle class="w" cx="245" cy="190" r="3"/>
+<circle class="w" cx="300" cy="30" r="4"/>
+<circle class="w" cx="690" cy="400" r="4"/>
+<text class="title" x="136" y="132" textLength="469" lengthAdjust="spacingAndGlyphs">MERRY CHRISTMAS JOANNE</text>
+<g id="christmas-tree" class="christmas-tree">
+<g class="tree">
+<path d="M364 380 Q385 374 402 379" stroke-width="11"/>
+<path d="M334 408 Q375 403 446 405" stroke-width="11"/>
+<path d="M334 436 L418 424" stroke-width="10"/>
+<path d="M316 465 Q370 462 440 466" stroke-width="8"/>
+<path d="M440 479 C380 488 279 498 279 516 C285 540 484 510 485 531 C490 552 246 562 247 582 C255 612 530 586 531 612 C535 632 420 640 340 643" stroke-width="10"/>
+<path d="M222 631 L240 630" stroke-width="11"/>
+<path d="M500 660 C420 668 210 676 208 696 C215 730 575 690 576 720 C570 750 330 762 212 768" stroke-width="10"/>
+<path d="M159 765 L180 765" stroke-width="11"/>
+<path d="M385 782 C260 788 154 800 155 824 C165 862 605 832 608 802 C605 786 500 778 385 782" stroke-width="10"/>
+<path d="M382 845 C382 870 384 902 396 902 C408 902 408 870 410 845" stroke-width="9"/>
+</g>
+<path class="top-star" d="M382 254 L395 291 L431 289 L402 314 L420 354 L383 335 L352 365 L356 322 L330 299 L370 292 Z"/><path d="M377 292 L385 327 M362 308 L405 303" stroke="#ede4dd" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path class="string" d="M299 505 V539"/><circle class="gold" cx="299" cy="534" r="2"/><rect class="gold" x="296" y="536" width="6" height="4"/>
+<circle cx="299" cy="547" r="8" fill="#b51f2a"/>
+<g transform="translate(299 547) scale(0.8)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M320 505 V554"/><circle class="gold" cx="320" cy="549" r="2"/><rect class="gold" x="317" y="551" width="6" height="4"/>
+<circle cx="320" cy="562" r="8" fill="#1f6b43"/>
+<g transform="translate(320 562) scale(0.8)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M338 502 V540"/><circle class="gold" cx="338" cy="535" r="2"/><rect class="gold" x="335" y="537" width="6" height="4"/>
+<circle cx="338" cy="548" r="8" fill="#b51f2a"/>
+<g transform="translate(338 548) scale(0.8)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M354 498 V520"/><circle class="gold" cx="354" cy="515" r="2"/><rect class="gold" x="351" y="517" width="6" height="4"/>
+<circle cx="354" cy="528" r="8" fill="#1f6b43"/>
+<g transform="translate(354 528) scale(0.8)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M376 496 V536"/><circle class="gold" cx="376" cy="531" r="2"/><rect class="gold" x="373" y="533" width="6" height="4"/>
+<circle cx="376" cy="544" r="8" fill="#b51f2a"/>
+<g transform="translate(376 544) scale(0.8)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M396 495 V540"/><circle class="gold" cx="396" cy="535" r="2"/><rect class="gold" x="393" y="537" width="6" height="4"/>
+<circle cx="396" cy="548" r="8" fill="#1f6b43"/>
+<g transform="translate(396 548) scale(0.8)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<path class="string" d="M335 565 V603"/><circle class="gold" cx="335" cy="598" r="2"/><rect class="gold" x="332" y="600" width="6" height="4"/>
+<circle cx="335" cy="613" r="10" fill="#b51f2a"/>
+<g transform="translate(335 613) scale(1.0)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M361 565 V623"/><circle class="gold" cx="361" cy="618" r="2"/><rect class="gold" x="358" y="620" width="6" height="4"/>
+<circle cx="361" cy="633" r="10" fill="#1f6b43"/>
+<g transform="translate(361 633) scale(1.0)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M383 563 V607"/><circle class="gold" cx="383" cy="602" r="2"/><rect class="gold" x="380" y="604" width="6" height="4"/>
+<circle cx="383" cy="617" r="10" fill="#b51f2a"/>
+<g transform="translate(383 617) scale(1.0)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M405 560 V583"/><circle class="gold" cx="405" cy="578" r="2"/><rect class="gold" x="402" y="580" width="6" height="4"/>
+<circle cx="405" cy="593" r="10" fill="#1f6b43"/>
+<g transform="translate(405 593) scale(1.0)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M431 560 V604"/><circle class="gold" cx="431" cy="599" r="2"/><rect class="gold" x="428" y="601" width="6" height="4"/>
+<circle cx="431" cy="614" r="10" fill="#b51f2a"/>
+<g transform="translate(431 614) scale(1.0)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M456 563 V610"/><circle class="gold" cx="456" cy="605" r="2"/><rect class="gold" x="453" y="607" width="6" height="4"/>
+<circle cx="456" cy="620" r="10" fill="#1f6b43"/>
+<g transform="translate(456 620) scale(1.0)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<path class="string" d="M236 695 V715"/><circle class="gold" cx="236" cy="710" r="2"/><rect class="gold" x="233" y="712" width="6" height="4"/>
+<circle cx="236" cy="722" r="7" fill="#b51f2a"/>
+<g transform="translate(236 722) scale(0.7)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M253 692 V727"/><circle class="gold" cx="253" cy="722" r="2"/><rect class="gold" x="250" y="724" width="6" height="4"/>
+<circle cx="253" cy="734" r="7" fill="#1f6b43"/>
+<g transform="translate(253 734) scale(0.7)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M267 690 V717"/><circle class="gold" cx="267" cy="712" r="2"/><rect class="gold" x="264" y="714" width="6" height="4"/>
+<circle cx="267" cy="724" r="7" fill="#b51f2a"/>
+<g transform="translate(267 724) scale(0.7)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M281 687 V701"/><circle class="gold" cx="281" cy="696" r="2"/><rect class="gold" x="278" y="698" width="6" height="4"/>
+<circle cx="281" cy="708" r="7" fill="#1f6b43"/>
+<g transform="translate(281 708) scale(0.7)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M298 684 V714"/><circle class="gold" cx="298" cy="709" r="2"/><rect class="gold" x="295" y="711" width="6" height="4"/>
+<circle cx="298" cy="721" r="7" fill="#b51f2a"/>
+<g transform="translate(298 721) scale(0.7)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M238 700 V754"/><circle class="gold" cx="238" cy="749" r="2"/><rect class="gold" x="235" y="751" width="6" height="4"/>
+<circle cx="238" cy="765" r="11" fill="#b51f2a"/>
+<g transform="translate(238 765) scale(1.1)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M265 690 V780"/><circle class="gold" cx="265" cy="775" r="2"/><rect class="gold" x="262" y="777" width="6" height="4"/>
+<circle cx="265" cy="791" r="11" fill="#1f6b43"/>
+<g transform="translate(265 791) scale(1.1)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M293 700 V762"/><circle class="gold" cx="293" cy="757" r="2"/><rect class="gold" x="290" y="759" width="6" height="4"/>
+<circle cx="293" cy="773" r="11" fill="#b51f2a"/>
+<g transform="translate(293 773) scale(1.1)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M314 680 V718"/><circle class="gold" cx="314" cy="713" r="2"/><rect class="gold" x="311" y="715" width="6" height="4"/>
+<circle cx="314" cy="725" r="7" fill="#1f6b43"/>
+<g transform="translate(314 725) scale(0.7)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<path class="string" d="M324 672 V709"/><circle class="gold" cx="324" cy="704" r="2"/><rect class="gold" x="321" y="706" width="6" height="4"/>
+<circle cx="324" cy="719" r="10" fill="#b51f2a"/>
+<g transform="translate(324 719) scale(1.0)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M320 690 V739"/><circle class="gold" cx="320" cy="734" r="2"/><rect class="gold" x="317" y="736" width="6" height="4"/>
+<circle cx="320" cy="750" r="11" fill="#1f6b43"/>
+<g transform="translate(320 750) scale(1.1)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M348 672 V730"/><circle class="gold" cx="348" cy="725" r="2"/><rect class="gold" x="345" y="727" width="6" height="4"/>
+<circle cx="348" cy="740" r="10" fill="#1f6b43"/>
+<g transform="translate(348 740) scale(1.0)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M347 700 V766"/><circle class="gold" cx="347" cy="761" r="2"/><rect class="gold" x="344" y="763" width="6" height="4"/>
+<circle cx="347" cy="777" r="11" fill="#b51f2a"/>
+<g transform="translate(347 777) scale(1.1)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M371 670 V714"/><circle class="gold" cx="371" cy="709" r="2"/><rect class="gold" x="368" y="711" width="6" height="4"/>
+<circle cx="371" cy="724" r="10" fill="#b51f2a"/>
+<g transform="translate(371 724) scale(1.0)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M374 700 V775"/><circle class="gold" cx="374" cy="770" r="2"/><rect class="gold" x="371" y="772" width="6" height="4"/>
+<circle cx="374" cy="786" r="11" fill="#1f6b43"/>
+<g transform="translate(374 786) scale(1.1)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<path class="string" d="M393 668 V693"/><circle class="gold" cx="393" cy="688" r="2"/><rect class="gold" x="390" y="690" width="6" height="4"/>
+<circle cx="393" cy="703" r="10" fill="#1f6b43"/>
+<g transform="translate(393 703) scale(1.0)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M405 690 V753"/><circle class="gold" cx="405" cy="748" r="2"/><rect class="gold" x="402" y="750" width="6" height="4"/>
+<circle cx="405" cy="764" r="11" fill="#b51f2a"/>
+<g transform="translate(405 764) scale(1.1)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M417 668 V714"/><circle class="gold" cx="417" cy="709" r="2"/><rect class="gold" x="414" y="711" width="6" height="4"/>
+<circle cx="417" cy="724" r="10" fill="#b51f2a"/>
+<g transform="translate(417 724) scale(1.0)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M440 668 V721"/><circle class="gold" cx="440" cy="716" r="2"/><rect class="gold" x="437" y="718" width="6" height="4"/>
+<circle cx="440" cy="731" r="10" fill="#1f6b43"/>
+<g transform="translate(440 731) scale(1.0)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<path class="string" d="M432 710 V780"/><circle class="gold" cx="432" cy="775" r="2"/><rect class="gold" x="429" y="777" width="6" height="4"/>
+<circle cx="432" cy="791" r="11" fill="#1f6b43"/>
+<g transform="translate(432 791) scale(1.1)"><rect x="-9.5" y="-3" width="19" height="6" fill="#f4efe9"/><path d="M-7 0H7" stroke="#b51f2a" stroke-width="2" stroke-dasharray="2 2"/></g>
+<path class="string" d="M460 710 V763"/><circle class="gold" cx="460" cy="758" r="2"/><rect class="gold" x="457" y="760" width="6" height="4"/>
+<circle cx="460" cy="774" r="11" fill="#b51f2a"/>
+<g transform="translate(460 774) scale(1.1)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M487 708 V739"/><circle class="gold" cx="487" cy="734" r="2"/><rect class="gold" x="484" y="736" width="6" height="4"/>
+<circle cx="487" cy="750" r="11" fill="#1f6b43"/>
+<g transform="translate(487 750) scale(1.1)"><path class="d" d="M0 -6V6M-5 -3L5 3M-5 3L5 -3"/></g>
+<path class="string" d="M514 708 V766"/><circle class="gold" cx="514" cy="761" r="2"/><rect class="gold" x="511" y="763" width="6" height="4"/>
+<circle cx="514" cy="777" r="11" fill="#b51f2a"/>
+<g transform="translate(514 777) scale(1.1)"><path class="d" d="M-9 -3l3 -2 3 2 3 -2 3 2 3 -2 3 2M-9 4l3 -2 3 2 3 -2 3 2 3 -2 3 2"/></g>
+<path class="string" d="M542 710 V776"/><circle class="gold" cx="542" cy="771" r="2"/><rect class="gold" x="539" y="773" width="6" height="4"/>
+<circle cx="542" cy="787" r="11" fill="#1f6b43"/>
+<g transform="translate(542 787) scale(1.1)"><path class="d" d="M0 -9C-6 -4 -6 4 0 9M0 -9C6 -4 6 4 0 9"/></g>
+<use href="#star" transform="translate(428 455) rotate(8) scale(1)"/>
+<ellipse cx="417" cy="410" rx="3.5" ry="8" fill="none" stroke="#c4262e" stroke-width="1.5"/>
+<use href="#wstar" transform="translate(271 621) rotate(8) scale(1)"/>
+<ellipse cx="261" cy="578" rx="3.5" ry="8" fill="none" stroke="#c4262e" stroke-width="1.5"/>
+<use href="#gstar" transform="translate(547 667) rotate(6) scale(1)"/>
+<ellipse cx="536" cy="621" rx="3.5" ry="8" fill="none" stroke="#c4262e" stroke-width="1.5"/>
+<use href="#red" transform="translate(501 328) rotate(12) scale(0.8)"/>
+<use href="#red" transform="translate(229 450) rotate(12) scale(0.8)"/>
+<use href="#red" transform="translate(575 541) rotate(12) scale(0.8)"/>
+<use href="#red" transform="translate(135 714) rotate(12) scale(0.8)"/>
+</g>
+<path fill="#c8d0da" d="M613 268H708V341H665L632 363V341H613Z"/><text class="yo" x="661" y="311">YO</text>
+<g fill="#cd9260"><circle cx="597" cy="382" r="27"/>
+<path stroke="#cd9260" stroke-width="28" stroke-linecap="round" d="M562 417L632 417M584 455L569 474M610 455L625 474"/>
+<path d="M572 400H622L618 465H576Z"/></g>
+<g fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round">
+<path d="M561 405q6 6 0 11t1 12M633 405q-6 6 0 11t-1 12M560 470q6 -6 12 1t12 1M610 472q6 6 12 -1t12 -2M586 391q11 10 22 0"/></g>
+<g fill="#b5343a"><circle cx="597" cy="418" r="4"/><circle cx="597" cy="430" r="4"/><circle cx="597" cy="442" r="4"/></g>
+<g fill="#fff"><circle cx="588" cy="376" r="3.5"/><circle cx="606" cy="376" r="3.5"/></g>
+<g fill="none" stroke="#111" stroke-width="2"><rect x="575" y="365" width="19" height="17" rx="7"/><rect x="600" y="365" width="19" height="17" rx="7"/><path d="M594 371q3 -3 6 0M575 370l-5 -2M619 370l5 -2"/></g>
+<g id="gift" class="interactive gift" role="button" tabindex="0" aria-label="Open the Christmas presents" aria-expanded="false">
+<rect x="201" y="902" width="24" height="38" fill="#7c2630"/>
+<path transform="translate(213 902) scale(0.6)" fill="none" stroke="#c4262e" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<circle class="w" cx="206" cy="908" r="1.5"/>
+<circle class="w" cx="206" cy="915" r="1.5"/>
+<circle class="w" cx="206" cy="922" r="1.5"/>
+<circle class="w" cx="206" cy="929" r="1.5"/>
+<circle class="w" cx="206" cy="936" r="1.5"/>
+<circle class="w" cx="214" cy="908" r="1.5"/>
+<circle class="w" cx="214" cy="915" r="1.5"/>
+<circle class="w" cx="214" cy="922" r="1.5"/>
+<circle class="w" cx="214" cy="929" r="1.5"/>
+<circle class="w" cx="214" cy="936" r="1.5"/>
+<circle class="w" cx="222" cy="908" r="1.5"/>
+<circle class="w" cx="222" cy="915" r="1.5"/>
+<circle class="w" cx="222" cy="922" r="1.5"/>
+<circle class="w" cx="222" cy="929" r="1.5"/>
+<circle class="w" cx="222" cy="936" r="1.5"/>
+<rect x="225" y="874" width="27" height="97" fill="#b9d8d0"/>
+<rect x="238" y="874" width="4" height="97" fill="#b5343a"/>
+<path transform="translate(240 880) scale(0.6)" fill="none" stroke="#b5343a" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<path d="M230 888l3 4-3 3zM248 892l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 899l3 4-3 3zM248 902l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 910l3 4-3 3zM248 912l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 921l3 4-3 3zM248 922l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 932l3 4-3 3zM248 932l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 943l3 4-3 3zM248 942l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 954l3 4-3 3zM248 952l3 4-3 3z" fill="#b5343a"/>
+<path d="M230 965l3 4-3 3zM248 962l3 4-3 3z" fill="#b5343a"/>
+<rect x="251" y="897" width="38" height="74" fill="#93bdb0"/>
+<rect x="265" y="897" width="8" height="74" fill="#e8dfd5"/>
+<path transform="translate(269 896) scale(0.6)" fill="none" stroke="#c4626a" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<rect x="277" y="910" width="38" height="8" fill="#2f5e49"/>
+<rect x="277" y="918" width="38" height="7" fill="#3d6e58"/>
+<path transform="translate(296 910) scale(0.5)" fill="none" stroke="#d8d0c6" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<rect x="176" y="940" width="48" height="31" fill="#245c3c"/>
+<rect x="181" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="189" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="197" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="205" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="213" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="221" y="940" width="2" height="31" fill="#3f7a56"/>
+<rect x="198" y="940" width="5" height="31" fill="#b5343a"/>
+<g fill="#b5343a"><circle cx="196" cy="950" r="5"/><circle cx="205" cy="951" r="5"/><circle cx="200" cy="957" r="5"/></g>
+<rect x="260" y="924" width="61" height="47" fill="#b83a3a"/>
+<circle class="w" cx="266" cy="933" r="4"/><path d="M263 930l-2 -3M269 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="266" cy="948" r="4"/><path d="M263 945l-2 -3M269 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="266" cy="963" r="4"/><path d="M263 960l-2 -3M269 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="276" cy="933" r="4"/><path d="M273 930l-2 -3M279 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="276" cy="948" r="4"/><path d="M273 945l-2 -3M279 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="276" cy="963" r="4"/><path d="M273 960l-2 -3M279 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="286" cy="933" r="4"/><path d="M283 930l-2 -3M289 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="286" cy="948" r="4"/><path d="M283 945l-2 -3M289 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="286" cy="963" r="4"/><path d="M283 960l-2 -3M289 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="296" cy="933" r="4"/><path d="M293 930l-2 -3M299 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="296" cy="948" r="4"/><path d="M293 945l-2 -3M299 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="296" cy="963" r="4"/><path d="M293 960l-2 -3M299 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="306" cy="933" r="4"/><path d="M303 930l-2 -3M309 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="306" cy="948" r="4"/><path d="M303 945l-2 -3M309 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="306" cy="963" r="4"/><path d="M303 960l-2 -3M309 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="316" cy="933" r="4"/><path d="M313 930l-2 -3M319 930l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="316" cy="948" r="4"/><path d="M313 945l-2 -3M319 945l2 -3" stroke="#fff" stroke-width="1.5"/>
+<circle class="w" cx="316" cy="963" r="4"/><path d="M313 960l-2 -3M319 960l2 -3" stroke="#fff" stroke-width="1.5"/>
+<rect x="311" y="910" width="69" height="61" fill="#c29a6b"/>
+<circle class="w" cx="318" cy="918" r="2"/>
+<circle class="w" cx="322" cy="930" r="2"/>
+<circle class="w" cx="318" cy="942" r="2"/>
+<circle class="w" cx="322" cy="954" r="2"/>
+<circle class="w" cx="318" cy="966" r="2"/>
+<circle class="w" cx="329" cy="918" r="2"/>
+<circle class="w" cx="333" cy="930" r="2"/>
+<circle class="w" cx="329" cy="942" r="2"/>
+<circle class="w" cx="333" cy="954" r="2"/>
+<circle class="w" cx="329" cy="966" r="2"/>
+<circle class="w" cx="340" cy="918" r="2"/>
+<circle class="w" cx="344" cy="930" r="2"/>
+<circle class="w" cx="340" cy="942" r="2"/>
+<circle class="w" cx="344" cy="954" r="2"/>
+<circle class="w" cx="340" cy="966" r="2"/>
+<circle class="w" cx="351" cy="918" r="2"/>
+<circle class="w" cx="355" cy="930" r="2"/>
+<circle class="w" cx="351" cy="942" r="2"/>
+<circle class="w" cx="355" cy="954" r="2"/>
+<circle class="w" cx="351" cy="966" r="2"/>
+<circle class="w" cx="362" cy="918" r="2"/>
+<circle class="w" cx="366" cy="930" r="2"/>
+<circle class="w" cx="362" cy="942" r="2"/>
+<circle class="w" cx="366" cy="954" r="2"/>
+<circle class="w" cx="362" cy="966" r="2"/>
+<circle class="w" cx="373" cy="918" r="2"/>
+<circle class="w" cx="377" cy="930" r="2"/>
+<circle class="w" cx="373" cy="942" r="2"/>
+<circle class="w" cx="377" cy="954" r="2"/>
+<circle class="w" cx="373" cy="966" r="2"/>
+<rect x="307" y="901" width="77" height="10" fill="#b08658"/>
+<rect x="341" y="901" width="8" height="70" fill="#c4262e"/>
+<path fill="#c4262e" d="M345 901C330 880 310 886 320 896Q330 904 345 901C360 880 380 886 370 896Q360 904 345 901"/>
+<rect x="382" y="912" width="56" height="59" fill="#cf5347"/>
+<path d="M383 924l5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4" fill="none" stroke="#f4e9df" stroke-width="2"/>
+<path d="M383 951l5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4" fill="none" stroke="#f4e9df" stroke-width="2"/>
+<path d="M383 961l5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4 5 -4 5 4" fill="none" stroke="#f4e9df" stroke-width="2"/>
+<rect x="382" y="934" width="56" height="6" fill="#4f7d4a"/>
+<rect x="406" y="912" width="7" height="59" fill="#4f7d4a"/>
+<path transform="translate(409 911) scale(1)" fill="none" stroke="#3f7040" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<rect x="441" y="916" width="65" height="55" fill="#cf5347"/>
+<rect x="438" y="900" width="72" height="17" fill="#3e5c55"/>
+<path transform="translate(474 898) scale(1)" fill="none" stroke="#d9776a" stroke-width="4" stroke-linejoin="round" d="M0 0C-8 -18 -28 -12 -20 -3Q-14 2 0 0C8 -18 28 -12 20 -3Q14 2 0 0M0 0l-10 11M0 0l10 11"/>
+<path class="w" d="M448 923l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M448 946l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M461 923l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M461 946l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M474 923l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M474 946l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M487 923l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M487 946l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M500 923l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<path class="w" d="M500 946l5 8h-2l4 7h-5v4h-4v-4h-5l4 -7h-2z"/>
+<rect x="170" y="870" width="350" height="110" fill="transparent" pointer-events="all" aria-hidden="true"/>
+</g>
+<g id="character" class="interactive character" role="button" tabindex="0" aria-label="Make the character wave">
+<g fill="none" stroke="#a50f12" stroke-width="15" stroke-linecap="round">
+<path d="M642 1005C615 1002 590 985 575 958M606 990L577 990M620 998Q622 982 612 972"/>
+<g class="wave-arm"><path d="M690 1005C718 990 738 970 732 933M722 975Q708 968 708 952M734 958L738 945"/></g></g>
+<g fill="#d9a86c"><path d="M617 1078V1035Q605 1015 600 1012Q625 1002 640 1008Q670 990 700 1000Q712 985 730 990Q725 1010 712 1022Q722 1045 722 1078Z"/>
+<circle cx="622" cy="1085" r="26"/><circle cx="728" cy="1085" r="26"/></g>
+<g fill="#111"><ellipse cx="649" cy="1044" rx="6" ry="9"/><ellipse cx="697" cy="1042" rx="6" ry="9"/><ellipse cx="674" cy="1064" rx="18" ry="12"/></g>
+<ellipse cx="668" cy="1060" rx="5" ry="3" fill="#fff"/>
+<rect x="565" y="925" width="190" height="153" fill="transparent" pointer-events="all" aria-hidden="true"/>
+</g>
+<g id="gift-message" class="gift-message interactive" role="button" tabindex="0" aria-label="Close the Christmas greeting" visibility="hidden" aria-hidden="true" aria-live="polite">
+<rect x="81" y="424" width="601" height="230" rx="20" fill="#fff8ee" fill-opacity="0.97" stroke="#c79a45" stroke-width="4" filter="drop-shadow(0 8px 15px #5b392966)"/>
+<text x="381" y="518" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#752630">Merry Christmas, Joanne!</text>
+<text x="381" y="565" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#333">semoga sentiasa bahagia wahai princess Joanne</text>
+<text x="381" y="606" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#735f4d">Tap this message to close</text>
+</g>
+</svg>
+<script>
+  const gift = document.getElementById("gift");
+  const giftMessage = document.getElementById("gift-message");
+  const character = document.getElementById("character");
+
+  function addActivationHandlers(element, activate) {
+    element.addEventListener("click", activate);
+    element.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        activate();
+      }
+    });
+  }
+  function closeGiftMessage() {
+    giftMessage.setAttribute("visibility", "hidden");
+    giftMessage.setAttribute("aria-hidden", "true");
+    gift.setAttribute("aria-expanded", "false");
+    giftMessage.classList.remove("show");
+  }
+
+  addActivationHandlers(gift, () => {
+    if (giftMessage.getAttribute("visibility") === "visible") return;
+    giftMessage.setAttribute("visibility", "visible");
+    giftMessage.setAttribute("aria-hidden", "false");
+    gift.setAttribute("aria-expanded", "true");
+    giftMessage.classList.remove("show");
+    requestAnimationFrame(() => {
+      if (giftMessage.getAttribute("visibility") === "visible") {
+        giftMessage.classList.add("show");
+      }
+    });
+  });
+  addActivationHandlers(giftMessage, closeGiftMessage);
+  addActivationHandlers(character, () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    character.classList.remove("waving");
+    requestAnimationFrame(() => character.classList.add("waving"));
+  });
+
+  character.addEventListener("animationend", (event) => {
+    if (event.target.classList.contains("wave-arm")) {
+      character.classList.remove("waving");
+    }
+  });
+</script>
+</body>
+</html>
